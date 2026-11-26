@@ -1263,5 +1263,465 @@
       "Stop before fatigue"
     ],
     "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-056",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Gear Check & Ready Stance",
+    "image": "56-gear-check-ready-stance.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-057",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Soft-Toss Mitt Target",
+    "image": "57-soft-toss-mitt-target.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-058",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Dry Blocking Position",
+    "image": "58-dry-blocking-position.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-059",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Soft-Ball Block & Find",
+    "image": "59-soft-ball-block-find.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-060",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Mask-Off Pop-Up Tracking",
+    "image": "60-mask-off-pop-up-tracking.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-061",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Lateral Block Rehearsal",
+    "image": "61-lateral-block-rehearsal.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-062",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Bunt Approach & Pickup",
+    "image": "62-bunt-approach-pickup.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-063",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Throw-Down Footwork",
+    "image": "63-throw-down-footwork.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-064",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Tag Position — No Runner",
+    "image": "64-tag-position-no-runner.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-065",
+    "sport": "baseball",
+    "category": "Catcher Skills",
+    "title": "Call the Play & Reset",
+    "image": "65-call-play-reset.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-066",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "Agree–Acknowledge–Pitch",
+    "image": "66-agree-acknowledge-pitch.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-067",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "Target Hold & Receive",
+    "image": "67-target-hold-receive.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-068",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "Ready for the Return",
+    "image": "68-ready-for-return.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-069",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "Reset Together",
+    "image": "69-reset-together.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-070",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "Pitch–Field–Ready",
+    "image": "70-pitch-field-ready.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-071",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "Count & Location Huddle",
+    "image": "71-count-location-huddle.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-072",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "Two-Zone Partner Command",
+    "image": "72-two-zone-partner-command.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-073",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "No-Ball Bunt Responsibility",
+    "image": "73-no-ball-bunt-responsibility.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-074",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "Cover Home Walk-Through",
+    "image": "74-cover-home-walk-through.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-075",
+    "sport": "baseball",
+    "category": "Pitcher-Catcher",
+    "title": "Pitch-by-Pitch Feedback",
+    "image": "75-pitch-by-pitch-feedback.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Baseball equipment and protective gear shown on card",
+    "setup": "Follow the illustrated setup. Use age-appropriate equipment and keep the active lane clear.",
+    "steps": [
+      "Review roles and safety before the repetition.",
+      "Complete the illustrated action at teaching pace.",
+      "Reset fully and communicate before the next repetition."
+    ],
+    "cues": [
+      "Communication",
+      "Control before speed",
+      "Safety first"
+    ],
+    "progression": "Progress only when technique, communication and workload remain appropriate."
   }
 ]
