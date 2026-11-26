@@ -1,0 +1,807 @@
+[
+  {
+    "id": "BB-001",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Balanced Stance & Freeze",
+    "image": "01-balanced-stance-freeze.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-002",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Tee Contact to Center",
+    "image": "02-tee-contact-center.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-003",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Stride to a Floor Marker",
+    "image": "03-stride-floor-marker.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-004",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Inside–Middle–Outside Tee",
+    "image": "04-inside-middle-outside-tee.png",
+    "level": "Development",
+    "duration": 8,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-005",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Soft-Toss Line Drives",
+    "image": "05-soft-toss-line-drives.png",
+    "level": "Development",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-006",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Load–Pause–Swing",
+    "image": "06-load-pause-swing.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-007",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Track & Call — No Swing",
+    "image": "07-track-call-no-swing.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-008",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Opposite-Field Tee Target",
+    "image": "08-opposite-field-tee-target.png",
+    "level": "Development",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-009",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Two-Strike Contact Round",
+    "image": "09-two-strike-contact-round.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-010",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Situational Target Hitting",
+    "image": "10-situational-target-hitting.png",
+    "level": "Academy",
+    "duration": 8,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-011",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Four-Seam Grip Check",
+    "image": "11-four-seam-grip-check.png",
+    "level": "Foundations",
+    "duration": 3,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-012",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Step Toward the Target",
+    "image": "12-step-toward-target.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-013",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Set Position & Target Look",
+    "image": "13-set-position-target-look.png",
+    "level": "Development",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-014",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Smooth Stride Rehearsal",
+    "image": "14-smooth-stride-rehearsal.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-015",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Easy Target Pitches",
+    "image": "15-easy-target-pitches.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Baseball equipment shown on card",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Review the drill card.",
+      "Set the drill area safely.",
+      "Complete the listed repetitions at a controlled pace."
+    ],
+    "cues": [
+      "Safety first",
+      "Quality before speed",
+      "Reset between repetitions"
+    ],
+    "progression": "Increase difficulty only after the player demonstrates control."
+  },
+  {
+    "id": "BB-016",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Pitch–Finish–Ready",
+    "image": "16-pitch-finish-ready.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Glove, baseball and target as shown",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Warm up before throwing.",
+      "Complete the drill within the planned throwing workload.",
+      "Reset fully between repetitions."
+    ],
+    "cues": [
+      "Smooth rhythm",
+      "Controlled effort",
+      "Stop for pain or fatigue"
+    ],
+    "progression": "Do not add pitches. Progress only within age-specific workload limits."
+  },
+  {
+    "id": "BB-017",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Set–Breathe–Deliver",
+    "image": "17-set-breathe-deliver.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Glove, baseball and target as shown",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Warm up before throwing.",
+      "Complete the drill within the planned throwing workload.",
+      "Reset fully between repetitions."
+    ],
+    "cues": [
+      "Smooth rhythm",
+      "Controlled effort",
+      "Stop for pain or fatigue"
+    ],
+    "progression": "Do not add pitches. Progress only within age-specific workload limits."
+  },
+  {
+    "id": "BB-018",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Two-Zone Fastball Command",
+    "image": "18-two-zone-fastball-command.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseball and target as shown",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Warm up before throwing.",
+      "Complete the drill within the planned throwing workload.",
+      "Reset fully between repetitions."
+    ],
+    "cues": [
+      "Smooth rhythm",
+      "Controlled effort",
+      "Stop for pain or fatigue"
+    ],
+    "progression": "Do not add pitches. Progress only within age-specific workload limits."
+  },
+  {
+    "id": "BB-019",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Count & Target Plan",
+    "image": "19-count-target-plan.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Glove, baseball and target as shown",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Warm up before throwing.",
+      "Complete the drill within the planned throwing workload.",
+      "Reset fully between repetitions."
+    ],
+    "cues": [
+      "Smooth rhythm",
+      "Controlled effort",
+      "Stop for pain or fatigue"
+    ],
+    "progression": "Do not add pitches. Progress only within age-specific workload limits."
+  },
+  {
+    "id": "BB-020",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Reset After a Miss",
+    "image": "20-reset-after-miss.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Glove, baseball and target as shown",
+    "setup": "Follow the setup shown on the instructional card.",
+    "steps": [
+      "Warm up before throwing.",
+      "Complete the drill within the planned throwing workload.",
+      "Reset fully between repetitions."
+    ],
+    "cues": [
+      "Smooth rhythm",
+      "Controlled effort",
+      "Stop for pain or fatigue"
+    ],
+    "progression": "Do not add pitches. Progress only within age-specific workload limits."
+  },
+  {
+    "id": "BB-021",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Machine Track & Call",
+    "image": "21-machine-track-call.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Track a short set without swinging. Call ball or strike after each pitch.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Quiet head",
+      "See the flight",
+      "Bat stays still"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-022",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Load on the Feed",
+    "image": "22-load-on-feed.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Use the machine's feed cue to prepare; swing only when ready.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Smooth load",
+      "No rushing",
+      "Eyes on release"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-023",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Middle-Target Contact",
+    "image": "23-middle-target-contact.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Hit a short round toward the center target at comfortable settings.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Controlled contact",
+      "Balanced finish",
+      "Quality over power"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-024",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Strike-Zone Decisions",
+    "image": "24-strike-zone-decisions.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Swing at strikes and take pitches outside your zone.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Decide from flight",
+      "Do not chase",
+      "Stay balanced"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-025",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Opposite-Field Contact",
+    "image": "25-opposite-field-contact-machine.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "At a suitable outer-half setting, aim controlled contact opposite field.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Let ball travel",
+      "Avoid reaching",
+      "Balanced finish"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-026",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Two-Strike Contact",
+    "image": "26-two-strike-contact-machine.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Treat each pitch as two strikes; protect the zone without chasing.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "See it early",
+      "Contact before power",
+      "Protect the zone"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-027",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Take One, Hit One",
+    "image": "27-take-one-hit-one.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Alternate a tracked take and a controlled swing.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Same preparation",
+      "Track every pitch",
+      "Controlled swing"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-028",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Location Reset Round",
+    "image": "28-location-reset-round.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Coach stops the machine to change location between short rounds. Recheck settings before hitting.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Adapt target",
+      "Keep mechanics comfortable",
+      "Machine off for adjustment"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-029",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Count-Based At-Bat",
+    "image": "29-count-based-at-bat.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Coach announces a count. Make swing decisions and update the count after each pitch.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Have a plan",
+      "Track each pitch",
+      "Stay within the zone"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-030",
+    "sport": "baseball",
+    "category": "Pitching Machine - Hitting",
+    "title": "Quality-Contact Challenge",
+    "image": "30-quality-contact-challenge.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Score balanced, solid contact in a short round; stop before fatigue changes the swing.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Quality over power",
+      "Balanced finish",
+      "Stop before fatigue"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-031",
+    "sport": "baseball",
+    "category": "Pitching Machine - Catching",
+    "title": "Center-Target Receiving",
+    "image": "31-center-target-receiving.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Receive easy centered pitches from a comfortable stance.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Track into mitt",
+      "Relaxed glove",
+      "Stay centered"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-032",
+    "sport": "baseball",
+    "category": "Pitching Machine - Catching",
+    "title": "High-Low Receiving",
+    "image": "32-high-low-receiving.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Practice two comfortable heights in separate rounds. Coach stops the machine before changing settings.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Small adjustments",
+      "No forced reach",
+      "Track into mitt"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-033",
+    "sport": "baseball",
+    "category": "Pitching Machine - Catching",
+    "title": "Inside-Outside Receiving",
+    "image": "33-inside-outside-receiving.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Receive modest side-to-side locations in separate controlled rounds.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Balanced base",
+      "See the ball",
+      "Quiet receiving"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-034",
+    "sport": "baseball",
+    "category": "Pitching Machine - Catching",
+    "title": "Receive-Secure-Transfer",
+    "image": "34-receive-secure-transfer.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Receive, secure, then transfer to the throwing hand. Coach feeds only after you reset.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Secure first",
+      "Smooth exchange",
+      "Reset fully"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-035",
+    "sport": "baseball",
+    "category": "Pitching Machine - Catching",
+    "title": "Receive-Rise-Reset",
+    "image": "35-receive-rise-reset.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Pitching machine, baseballs, protective screen and player protective equipment",
+    "setup": "Adult-operated pitching machine at coach-selected settings appropriate to ability. Follow manufacturer guidance and keep players clear during setup.",
+    "steps": [
+      "Test machine settings with players clear.",
+      "Receive, secure and rise under control without throwing. Reset before the next feed.",
+      "Stop the machine before retrieval or adjustments."
+    ],
+    "cues": [
+      "Feet under body",
+      "Controlled movement",
+      "Secure first"
+    ],
+    "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  }
+]
