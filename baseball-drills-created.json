@@ -1,0 +1,107 @@
+[
+  {
+    "id": "BB-001",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Balanced Stance & Freeze",
+    "image": "01-balanced-stance-freeze.png"
+  },
+  {
+    "id": "BB-002",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Tee Contact to Center",
+    "image": "02-tee-contact-center.png"
+  },
+  {
+    "id": "BB-003",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Stride to a Floor Marker",
+    "image": "03-stride-floor-marker.png"
+  },
+  {
+    "id": "BB-004",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Inside–Middle–Outside Tee",
+    "image": "04-inside-middle-outside-tee.png"
+  },
+  {
+    "id": "BB-005",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Soft-Toss Line Drives",
+    "image": "05-soft-toss-line-drives.png"
+  },
+  {
+    "id": "BB-006",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Load–Pause–Swing",
+    "image": "06-load-pause-swing.png"
+  },
+  {
+    "id": "BB-007",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Track & Call — No Swing",
+    "image": "07-track-call-no-swing.png"
+  },
+  {
+    "id": "BB-008",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Opposite-Field Tee Target",
+    "image": "08-opposite-field-tee-target.png"
+  },
+  {
+    "id": "BB-009",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Two-Strike Contact Round",
+    "image": "09-two-strike-contact-round.png"
+  },
+  {
+    "id": "BB-010",
+    "sport": "baseball",
+    "category": "Batting",
+    "title": "Situational Target Hitting",
+    "image": "10-situational-target-hitting.png"
+  },
+  {
+    "id": "BB-011",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Four-Seam Grip Check",
+    "image": "11-four-seam-grip-check.png"
+  },
+  {
+    "id": "BB-012",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Step Toward the Target",
+    "image": "12-step-toward-target.png"
+  },
+  {
+    "id": "BB-013",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Set Position & Target Look",
+    "image": "13-set-position-target-look.png"
+  },
+  {
+    "id": "BB-014",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Smooth Stride Rehearsal",
+    "image": "14-smooth-stride-rehearsal.png"
+  },
+  {
+    "id": "BB-015",
+    "sport": "baseball",
+    "category": "Pitching",
+    "title": "Easy Target Pitches",
+    "image": "15-easy-target-pitches.png"
+  }
+]
