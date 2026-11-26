@@ -803,5 +803,465 @@
       "Secure first"
     ],
     "progression": "Change only one variable at a time and stop before fatigue changes technique."
+  },
+  {
+    "id": "BB-036",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Ready Position & First Step",
+    "image": "36-ready-position-first-step.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-037",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Roll–Field–Freeze",
+    "image": "37-roll-field-freeze.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-038",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Side-to-Side Grounders",
+    "image": "38-side-to-side-grounders.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-039",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Field–Set–Throw",
+    "image": "39-field-set-throw.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-040",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Drop-Step Fly-Ball Tracking",
+    "image": "40-drop-step-fly-ball-tracking.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-041",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Backhand Ground-Ball Control",
+    "image": "41-backhand-ground-ball-control.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-042",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Slow Roller Approach",
+    "image": "42-slow-roller-approach.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-043",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Underhand Feed to Base",
+    "image": "43-underhand-feed-to-base.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-044",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Relay Alignment & Turn",
+    "image": "44-relay-alignment-turn.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-045",
+    "sport": "baseball",
+    "category": "Defense & Fielding",
+    "title": "Backup the Throw",
+    "image": "45-backup-the-throw.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-046",
+    "sport": "baseball",
+    "category": "Pitching Machine - Fly Balls",
+    "title": "Machine Centered Fly Read",
+    "image": "46-machine-centered-fly-read.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-047",
+    "sport": "baseball",
+    "category": "Pitching Machine - Fly Balls",
+    "title": "Machine Drop-Step Left",
+    "image": "47-machine-drop-step-left.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-048",
+    "sport": "baseball",
+    "category": "Pitching Machine - Fly Balls",
+    "title": "Machine Drop-Step Right",
+    "image": "48-machine-drop-step-right.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-049",
+    "sport": "baseball",
+    "category": "Pitching Machine - Fly Balls",
+    "title": "Machine Angle & Reset",
+    "image": "49-machine-angle-reset.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-050",
+    "sport": "baseball",
+    "category": "Pitching Machine - Fly Balls",
+    "title": "Machine Catch & Crow-Hop",
+    "image": "50-machine-catch-crow-hop.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-051",
+    "sport": "baseball",
+    "category": "Coach-Hit Fly Balls",
+    "title": "Fungo Center-Field Read",
+    "image": "51-fungo-center-field-read.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-052",
+    "sport": "baseball",
+    "category": "Coach-Hit Fly Balls",
+    "title": "Fungo Left-Right Routes",
+    "image": "52-fungo-left-right-routes.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-053",
+    "sport": "baseball",
+    "category": "Coach-Hit Fly Balls",
+    "title": "Fungo Shallow-Fly Approach",
+    "image": "53-fungo-shallow-fly-approach.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-054",
+    "sport": "baseball",
+    "category": "Coach-Hit Fly Balls",
+    "title": "Fungo Deep-Fly Turn & Run",
+    "image": "54-fungo-deep-fly-turn-run.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
+  },
+  {
+    "id": "BB-055",
+    "sport": "baseball",
+    "category": "Coach-Hit Fly Balls",
+    "title": "Fungo Call & Yield",
+    "image": "55-fungo-call-yield.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, cones or training equipment shown on card",
+    "setup": "Use the space and equipment shown on the instructional card. Keep one active player per lane and separate throwing/hitting areas.",
+    "steps": [
+      "Review the instructional card and establish a clear lane.",
+      "Complete a short controlled set using the movement shown.",
+      "Reset fully before the next repetition."
+    ],
+    "cues": [
+      "Quality before speed",
+      "Communicate",
+      "Stop before fatigue"
+    ],
+    "progression": "Increase speed, distance or decision-making only after safe, controlled technique is consistent."
   }
 ]
