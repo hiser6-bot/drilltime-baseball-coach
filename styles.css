@@ -2,3 +2,6 @@
 :root{--teal:#16b8a6;--amber:#f4b544;--grass:#6f9f45;--clay:#c98552;--leather:#b87932}.chip.on{background:var(--teal);color:#10242b;border-color:#0b8f82}.eyebrow{color:#0879dd}.primary{background:#168bff}.body h3{border-bottom:3px solid var(--amber);padding-bottom:5px}.practice-item{border-left-color:var(--teal)}.panel h3{color:#171c23}.panel h3:after{content:'';display:block;width:38px;height:3px;background:var(--amber);margin-top:4px;border-radius:3px}.hero{border-color:var(--teal)}
 
 :root{--grass:#6f9f45;--clay:#c98552;--amber:#f4b544;--teal:#16b8a6}.chip.on{background:var(--teal)!important;color:#10242b!important}.body h3{border-bottom:3px solid var(--amber);padding-bottom:5px}.practice-item{border-left-color:var(--teal)!important}.hero{border-color:var(--teal)!important}
+
+/* DrillTime QA v0.7: preserve entire drill card artwork */
+.thumb{height:auto!important;min-height:280px!important;padding:10px;background:#fff!important}.thumb img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;display:block!important}.detail-img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;background:#fff!important;padding:8px!important}@media(max-width:420px){.thumb{min-height:190px!important;padding:5px}.detail-img{padding:4px!important}}

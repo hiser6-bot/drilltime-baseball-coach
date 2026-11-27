@@ -1,16 +1,11 @@
-# DrillTime Baseball Coach — 110 Drill Master
+# DrillTime Baseball Coach — QA Master v0.7
 
-110 visual baseball drills with the expanded natural baseball palette. Drills 01–60 have green, brown/clay, teal and amber accents applied; 01–06 are fully redesigned replacement cards. Drills 61–110 use the newer rich-color card style.
+110-drill master build.
 
-- Batting: 10
-- Pitching: 10
-- Pitching Machine - Hitting: 10
-- Pitching Machine - Catching: 5
-- Defense & Fielding: 10
-- Pitching Machine - Fly Balls: 5
-- Coach-Hit Fly Balls: 5
-- Catcher Skills: 10
-- Pitcher-Catcher: 10
-- Baserunning: 10
-- Sliding: 10
-- Conditioning: 15
+Quality corrections:
+- Removed the artificial green/brown overlay stripes from drills 07–60.
+- Rebuilt drills 07–12 as full replacement cards with safe margins and richer baseball colors.
+- Restored clean source art for drills 13–60 and applied only subtle contextual natural-color tinting in illustration backgrounds.
+- Standardized all 110 images onto a 1200×800 canvas without cropping.
+- Updated app CSS so thumbnails and drill detail views always use `object-fit: contain` and auto height rather than crop oversized artwork.
+- Service worker cache bumped to v07.
