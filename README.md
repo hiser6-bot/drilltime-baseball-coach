@@ -1,6 +1,6 @@
-# DrillTime Baseball Coach — 75 Drill Working Build
+# DrillTime Baseball Coach — 110 Drill Master
 
-Current app library: 75 visual drills.
+110 visual baseball drills with the expanded natural baseball palette. Drills 01–60 have green, brown/clay, teal and amber accents applied; 01–06 are fully redesigned replacement cards. Drills 61–110 use the newer rich-color card style.
 
 - Batting: 10
 - Pitching: 10
@@ -11,5 +11,6 @@ Current app library: 75 visual drills.
 - Coach-Hit Fly Balls: 5
 - Catcher Skills: 10
 - Pitcher-Catcher: 10
-
-All app styling uses the richer DrillTime baseball palette: graphite, electric blue, teal, amber, natural grass/clay and tan equipment accents.
+- Baserunning: 10
+- Sliding: 10
+- Conditioning: 15

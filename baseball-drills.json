@@ -1723,5 +1723,810 @@
       "Safety first"
     ],
     "progression": "Progress only when technique, communication and workload remain appropriate."
+  },
+  {
+    "id": "BB-076",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "Home-to-First Acceleration",
+    "image": "76-home-to-first-acceleration.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-077",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "Run Through First",
+    "image": "77-run-through-first.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-078",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "Round First Under Control",
+    "image": "78-round-first-under-control.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-079",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "Primary Lead & Return",
+    "image": "79-primary-lead-return.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-080",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "Secondary Lead & Reset",
+    "image": "80-secondary-lead-reset.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-081",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "Read the Ball in the Dirt",
+    "image": "81-read-ball-in-dirt.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-082",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "First-to-Third Read",
+    "image": "82-first-to-third-read.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-083",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "Tag-Up Timing",
+    "image": "83-tag-up-timing.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-084",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "Rundown Decision Walk-Through",
+    "image": "84-rundown-decision-walkthrough.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-085",
+    "sport": "baseball",
+    "category": "Baserunning",
+    "title": "Two-Out Force Read",
+    "image": "85-two-out-force-read.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-086",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Seated Figure-Four Shape",
+    "image": "86-seated-figure-four-shape.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-087",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Hands-Up Seated Balance",
+    "image": "87-hands-up-seated-balance.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-088",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Slide or Run-Through?",
+    "image": "88-slide-or-run-through.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-089",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Low-Start Slide Intro",
+    "image": "89-low-start-slide-intro.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-090",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Straight Feet-First Slide",
+    "image": "90-straight-feet-first-slide.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-091",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Soft-Marker Arrival",
+    "image": "91-soft-marker-arrival.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-092",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Slide-Distance Read",
+    "image": "92-slide-distance-read.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-093",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Slide–Stop–Stand",
+    "image": "93-slide-stop-stand.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-094",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Return-to-Base Decision",
+    "image": "94-return-to-base-decision.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-095",
+    "sport": "baseball",
+    "category": "Sliding",
+    "title": "Game-Cue Sliding Choice",
+    "image": "95-game-cue-sliding-choice.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-096",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Cone Trail Jog",
+    "image": "96-cone-trail-jog.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-097",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Line Hop Stick",
+    "image": "97-line-hop-stick.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-098",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Side Shuffle Path",
+    "image": "98-side-shuffle-path.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-099",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Quick Feet Floor Squares",
+    "image": "99-quick-feet-floor-squares.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-100",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Color Cone Reaction",
+    "image": "100-color-cone-reaction.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-101",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Short Acceleration Walk Back",
+    "image": "101-short-acceleration-walk-back.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-102",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Shuffle Turn Run",
+    "image": "102-shuffle-turn-run.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-103",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Low Hop Landing Series",
+    "image": "103-low-hop-landing-series.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-104",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Short Shuttle Control",
+    "image": "104-short-shuttle-control.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-105",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Dead Bug Core Control",
+    "image": "105-dead-bug-core-control.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-106",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Basepath Acceleration Intervals",
+    "image": "106-basepath-acceleration-intervals.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-107",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Lateral Bound Hold",
+    "image": "107-lateral-bound-hold.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-108",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Three Cone Direction Change",
+    "image": "108-three-cone-direction-change.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-109",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Split Squat Control",
+    "image": "109-split-squat-control.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
+  },
+  {
+    "id": "BB-110",
+    "sport": "baseball",
+    "category": "Conditioning",
+    "title": "Side Plank Stability",
+    "image": "110-side-plank-stability.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Use the age-appropriate equipment shown on the drill card.",
+    "setup": "Follow the card setup and keep the activity lane clear.",
+    "steps": [
+      "Review the illustrated setup and safety cue.",
+      "Complete the listed repetitions at teaching pace.",
+      "Reset and rest before technique deteriorates."
+    ],
+    "cues": [
+      "Control before speed",
+      "Use clear space",
+      "Stop before fatigue"
+    ],
+    "progression": "Progress only after safe and consistent technique."
   }
 ]
