@@ -3,660 +3,2653 @@
     "id": "BB-001",
     "category": "Batting",
     "title": "Balanced Stance & Freeze",
-    "image": "001-drill.png"
+    "image": "001-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Foam bat; helmet optional per league/facility; clear swing zone",
+    "setup": "Set a comfortable balanced batting stance with feet slightly wider than shoulders. No ball is required.",
+    "steps": [
+      "Place feet in a balanced hitting position.",
+      "Bring the bat comfortably near the rear shoulder.",
+      "Hold the stance for 3 seconds.",
+      "Relax and reset before repeating."
+    ],
+    "cues": [
+      "Balanced feet",
+      "Relaxed hands",
+      "Eyes forward",
+      "Stay centered"
+    ],
+    "progression": "Add a small stride and return to the same balanced stance.",
+    "safety": "Keep the swing area clear. Use a foam bat for beginners and stop if the stance causes discomfort."
   },
   {
     "id": "BB-002",
     "category": "Batting",
     "title": "Tee Contact to Center",
-    "image": "002-drill.png"
+    "image": "002-drill.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Batting tee, helmet, bat, baseballs or age-appropriate training balls, hitting net",
+    "setup": "Place the tee at a comfortable middle contact point with the net directly in the hitting lane.",
+    "steps": [
+      "Set a balanced stance behind the tee.",
+      "Focus on the ball and make a controlled swing.",
+      "Drive the ball toward the center target.",
+      "Finish balanced and reset before the next rep."
+    ],
+    "cues": [
+      "See the ball",
+      "Controlled swing",
+      "Balanced finish",
+      "Clear swing zone"
+    ],
+    "progression": "Move the tee slightly to different legal contact points or add a smaller center target.",
+    "safety": "Wear a batting helmet. Keep everyone outside the swing and batted-ball lanes. Retrieve balls only when hitting stops."
   },
   {
     "id": "BB-003",
     "category": "Batting",
     "title": "Stride to a Floor Marker",
-    "image": "003-drill.png"
+    "image": "003-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Foam bat, helmet, flat floor marker",
+    "setup": "Place a flat marker where the lead foot can make a short comfortable stride.",
+    "steps": [
+      "Begin in a balanced stance.",
+      "Take a small stride to the marker without swinging.",
+      "Freeze and check balance.",
+      "Return to the start position and repeat."
+    ],
+    "cues": [
+      "Small step",
+      "Stay centered",
+      "Quiet head",
+      "No swing needed"
+    ],
+    "progression": "Add a tee only after the stride can be repeated without losing balance.",
+    "safety": "Keep a clear swing zone even during dry work. Use a flat non-slip marker."
   },
   {
     "id": "BB-004",
     "category": "Batting",
     "title": "Inside–Middle–Outside Tee",
-    "image": "004-drill.png"
+    "image": "004-drill.png",
+    "level": "Development",
+    "duration": 8,
+    "players": "1+",
+    "equipment": "Batting tee, helmet, bat, baseballs, hitting net",
+    "setup": "Use one tee and move it between inside, middle and outside contact locations. For a right-handed hitter, inside is farther forward and outside is deeper; mirror for left-handed hitters.",
+    "steps": [
+      "Hit 3 controlled balls from the inside location.",
+      "Move the tee to the middle location and hit 3.",
+      "Move the tee to the outside location and hit 3.",
+      "Reset balance between every swing."
+    ],
+    "cues": [
+      "Adjust contact point",
+      "Track ball",
+      "Stay balanced",
+      "Do not reach"
+    ],
+    "progression": "Coach can call the location before the hitter steps in, or reduce the target size after consistent contact.",
+    "safety": "Wear a helmet. Use only one tee at a time. Keep the net and all people outside the bat path."
   },
   {
     "id": "BB-005",
     "category": "Batting",
     "title": "Soft-Toss Line Drives",
-    "image": "005-drill.png"
+    "image": "005-drill.png",
+    "level": "Development",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "Helmet, bat, soft training balls, hitting net, protective toss screen",
+    "setup": "Place the hitter in front of a net and the coach behind a protective screen outside the swing and batted-ball lanes.",
+    "steps": [
+      "Hitter gets set and looks to the toss point.",
+      "Coach makes a gentle consistent soft toss.",
+      "Hitter tracks the ball and makes controlled contact into the net.",
+      "Reset completely before the next toss."
+    ],
+    "cues": [
+      "See the toss",
+      "Smooth timing",
+      "Controlled contact",
+      "Balanced finish"
+    ],
+    "progression": "Vary the toss slightly within the strike zone or add a broad line-drive target in the net.",
+    "safety": "Helmet required. Coach remains behind protection and outside the bat arc. Stop hitting before retrieving balls."
   },
   {
     "id": "BB-006",
     "category": "Batting",
     "title": "Load–Pause–Swing",
-    "image": "006-drill.png"
+    "image": "006-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Batting tee, helmet, bat, baseballs, hitting net",
+    "setup": "Set a tee at a comfortable middle contact point with a clear hitting lane.",
+    "steps": [
+      "Move into the load without overstriding.",
+      "Pause briefly while remaining balanced.",
+      "Swing through the tee ball.",
+      "Finish balanced and reset."
+    ],
+    "cues": [
+      "Stay centered",
+      "Relax hands",
+      "Smooth sequence",
+      "Finish balanced"
+    ],
+    "progression": "Gradually shorten the pause until the load and swing flow continuously.",
+    "safety": "Helmet required. Keep the swing zone and net lane clear. Retrieve balls only when hitting stops."
   },
   {
     "id": "BB-007",
     "category": "Batting",
     "title": "Track & Call — No Swing",
-    "image": "007-drill.png"
+    "image": "007-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, bat, soft training balls, protected coach toss station",
+    "setup": "Hitter stands in a normal stance while the protected coach provides gentle tosses. The hitter does not swing.",
+    "steps": [
+      "Track each toss from release to the plate.",
+      "Keep the bat still near the shoulder.",
+      "After the ball passes, call “strike” or “ball.”",
+      "Reset the eyes to the release point."
+    ],
+    "cues": [
+      "Quiet head",
+      "Watch the flight",
+      "Bat stays still",
+      "Decide after tracking"
+    ],
+    "progression": "Coach can vary obvious strikes and balls, then gradually make locations closer to the edge of the zone.",
+    "safety": "Helmet required. Coach stays behind protection. Keep swing and toss lanes clear even though the hitter is not swinging."
   },
   {
     "id": "BB-008",
     "category": "Batting",
     "title": "Opposite-Field Tee Target",
-    "image": "008-drill.png"
+    "image": "008-drill.png",
+    "level": "Development",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Batting tee, helmet, bat, baseballs, target net",
+    "setup": "Place the tee on the outer half at an age-appropriate contact depth and identify an opposite-field target in the net.",
+    "steps": [
+      "Set a balanced stance.",
+      "Allow the outside pitch location to travel deeper.",
+      "Make controlled contact toward the opposite-field target.",
+      "Reset fully before the next swing."
+    ],
+    "cues": [
+      "Let ball travel",
+      "Stay balanced",
+      "Avoid reaching",
+      "Use the whole field"
+    ],
+    "progression": "Mirror the setup for opposite-handed hitters or reduce target size after consistent contact.",
+    "safety": "Helmet required. Use a clear swing zone and target net. Retrieve balls only when hitting stops."
   },
   {
     "id": "BB-009",
     "category": "Batting",
     "title": "Two-Strike Contact Round",
-    "image": "009-drill.png"
+    "image": "009-drill.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Helmet, bat, soft training balls, hitting net, protected tossing station",
+    "setup": "Begin each repetition as a simulated two-strike count with the coach protected and the hitting lane clear.",
+    "steps": [
+      "Prepare with the normal stance and load.",
+      "Track the toss and swing at strikes.",
+      "Take pitches clearly outside the zone.",
+      "Prioritize solid contact over maximum power."
+    ],
+    "cues": [
+      "Balanced base",
+      "See it early",
+      "Contact over power",
+      "Do not chase"
+    ],
+    "progression": "Add count-based locations or a broad fair-contact target after sound decisions are consistent.",
+    "safety": "Helmet required. Protected coach station. Keep the swing zone clear and stop before fatigue changes mechanics."
   },
   {
     "id": "BB-010",
     "category": "Batting",
     "title": "Situational Target Hitting",
-    "image": "010-drill.png"
+    "image": "010-drill.png",
+    "level": "Academy",
+    "duration": 8,
+    "players": "1+",
+    "equipment": "Batting tee, helmet, bat, baseballs, hitting net with center and opposite-field targets",
+    "setup": "Mark broad center and opposite-field targets on the net. Coach calls the target before each swing.",
+    "steps": [
+      "Listen to the target call before setting the stance.",
+      "Adjust the intended contact point for the target.",
+      "Make a controlled line-drive swing.",
+      "Evaluate the result and reset."
+    ],
+    "cues": [
+      "Plan before swing",
+      "Stay within range",
+      "Balanced finish",
+      "Controlled contact"
+    ],
+    "progression": "Add an inside target or randomize target calls once the hitter can control center and opposite-field contact.",
+    "safety": "Helmet required. Keep all people clear of swing and batted-ball lanes. Stop hitting before ball retrieval."
   },
   {
     "id": "BB-011",
     "category": "Pitching",
     "title": "Four-Seam Grip Check",
-    "image": "011-drill.png"
+    "image": "011-drill.png",
+    "level": "Foundations",
+    "duration": 3,
+    "players": "1+",
+    "equipment": "Age-appropriate baseball; coach supervision",
+    "setup": "Use a dry grip check with no throwing. The player holds the ball where the seams can be seen clearly.",
+    "steps": [
+      "Place index and middle fingers comfortably across four seams.",
+      "Place the thumb underneath the ball.",
+      "Hold the ball with a relaxed grip.",
+      "Show the coach, relax the hand and repeat."
+    ],
+    "cues": [
+      "Gentle grip",
+      "Fingers across seams",
+      "Thumb underneath",
+      "No squeezing"
+    ],
+    "progression": "Progress to easy short-distance catch only as part of the planned throwing session.",
+    "safety": "Do not force finger placement. No throwing is required for this drill. Stop for hand or arm discomfort."
   },
   {
     "id": "BB-012",
     "category": "Pitching",
     "title": "Step Toward the Target",
-    "image": "012-drill.png"
+    "image": "012-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Soft or age-appropriate ball, glove, nearby target net",
+    "setup": "Use a short comfortable throwing distance with an unobstructed lane.",
+    "steps": [
+      "Turn the body comfortably sideways to the target.",
+      "Step with the foot opposite the throwing arm.",
+      "Make an easy toss toward the target.",
+      "Allow a natural finish and reset."
+    ],
+    "cues": [
+      "Eyes on target",
+      "Easy effort",
+      "Opposite-foot step",
+      "Natural finish"
+    ],
+    "progression": "Increase distance slightly only after easy accurate throws and within the day’s throwing plan.",
+    "safety": "Warm up first. Count these throws in total workload. Keep lane clear and stop for arm pain or fatigue."
   },
   {
     "id": "BB-013",
     "category": "Pitching",
     "title": "Set Position & Target Look",
-    "image": "013-drill.png"
+    "image": "013-drill.png",
+    "level": "Development",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Glove, flat ground, visual target; no ball required",
+    "setup": "Stand on flat ground in a comfortable set position facing a clear target.",
+    "steps": [
+      "Set the feet in a balanced position.",
+      "Bring the hands together comfortably.",
+      "Look at the target and take a relaxed breath.",
+      "Reset without throwing."
+    ],
+    "cues": [
+      "Balanced base",
+      "Relaxed shoulders",
+      "Eyes forward",
+      "No forced positions"
+    ],
+    "progression": "Blend the set position into a slow dry stride rehearsal before adding any planned throws.",
+    "safety": "Dry drill only. Warm up before later throwing. Stop if any position causes pain or discomfort."
   },
   {
     "id": "BB-014",
     "category": "Pitching",
     "title": "Smooth Stride Rehearsal",
-    "image": "014-drill.png"
+    "image": "014-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Glove, flat ground, direction marker; no ball required",
+    "setup": "Place a direction marker toward the target and rehearse the motion without a ball.",
+    "steps": [
+      "Begin in a comfortable set position.",
+      "Move smoothly into a controlled leg lift.",
+      "Stride comfortably toward the marker.",
+      "Allow the body to turn naturally, then reset."
+    ],
+    "cues": [
+      "Comfortable stride",
+      "Stay controlled",
+      "Balanced landing",
+      "Never force positions"
+    ],
+    "progression": "Connect the dry stride to an easy planned pitch after the movement is repeatable and comfortable.",
+    "safety": "Dry drill does not justify extra pitches later. Stop for hip, knee, shoulder or arm pain."
   },
   {
     "id": "BB-015",
     "category": "Pitching",
     "title": "Easy Target Pitches",
-    "image": "015-drill.png"
+    "image": "015-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Baseball, glove, large target net",
+    "setup": "After a normal warm-up, use a comfortable pitching distance and a large center target.",
+    "steps": [
+      "Set the feet and select the middle target.",
+      "Deliver an easy fastball with smooth rhythm.",
+      "Finish naturally and regain balance.",
+      "Reset fully before the next pitch."
+    ],
+    "cues": [
+      "Smooth rhythm",
+      "Easy effort",
+      "Balanced finish",
+      "Accuracy before speed"
+    ],
+    "progression": "Move to two broad target zones during the existing planned workload.",
+    "safety": "Every pitch counts toward workload. Follow age-specific Pitch Smart/league limits and rest requirements. Stop for arm pain or fatigue."
   },
   {
     "id": "BB-016",
     "category": "Pitching",
     "title": "Pitch–Finish–Ready",
-    "image": "016-drill.png"
+    "image": "016-drill.png",
+    "level": "Development",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Glove, flat ground, clear space; no ball required",
+    "setup": "Use a dry pitching motion with enough space to finish and move into a fielding-ready stance.",
+    "steps": [
+      "Rehearse an easy delivery without a ball.",
+      "Allow the follow-through to finish naturally.",
+      "Regain balance with the glove in front.",
+      "Settle into a fielding-ready stance and reset."
+    ],
+    "cues": [
+      "Natural finish",
+      "Regain balance",
+      "Eyes forward",
+      "Soft knees"
+    ],
+    "progression": "Use the ready position after planned easy pitches, without adding extra throws for the drill.",
+    "safety": "Dry drill only unless incorporated into planned pitching. Stop for pain, loss of balance or fatigue."
   },
   {
     "id": "BB-017",
     "category": "Pitching",
     "title": "Set–Breathe–Deliver",
-    "image": "017-drill.png"
+    "image": "017-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Baseball, glove, target net",
+    "setup": "Use a warmed-up pitcher and a large target at a comfortable distance.",
+    "steps": [
+      "Set the feet comfortably.",
+      "Take one relaxed breath and focus on the target.",
+      "Deliver an easy pitch with smooth rhythm.",
+      "Reset fully before the next pitch."
+    ],
+    "cues": [
+      "Relax shoulders",
+      "Smooth rhythm",
+      "No rushing",
+      "Commit to target"
+    ],
+    "progression": "Use the same breathing routine before different broad target locations within the planned session.",
+    "safety": "All pitches count toward workload. Follow age-specific pitch-count/rest rules. Stop for arm pain or fatigue."
   },
   {
     "id": "BB-018",
     "category": "Pitching",
     "title": "Two-Zone Fastball Command",
-    "image": "018-drill.png"
+    "image": "018-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Baseball, glove, target net with two broad zones",
+    "setup": "Mark two broad target zones, A and B, on a large net at a suitable distance.",
+    "steps": [
+      "Coach calls A or B before the pitch.",
+      "Pitcher confirms the intended zone.",
+      "Deliver the normal fastball at controlled effort.",
+      "Reset and accept the result without adding make-up pitches."
+    ],
+    "cues": [
+      "Choose target",
+      "Repeat routine",
+      "Accuracy before speed",
+      "Controlled effort"
+    ],
+    "progression": "Change the target call sequence or use a simple count scenario without increasing total planned pitches.",
+    "safety": "Use fastballs only for this drill. Count every pitch. Follow age-specific workload/rest rules and stop for arm pain or fatigue."
   },
   {
     "id": "BB-019",
     "category": "Pitching",
     "title": "Count & Target Plan",
-    "image": "019-drill.png"
+    "image": "019-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Glove, coach, count/target board; no throwing required",
+    "setup": "Use a dry strategy discussion with a simple count and broad fastball target diagram.",
+    "steps": [
+      "Coach announces a game count.",
+      "Pitcher identifies a broad fastball target.",
+      "Explain the reason for the choice.",
+      "Rehearse the pre-pitch routine without a ball."
+    ],
+    "cues": [
+      "Have a plan",
+      "Keep it simple",
+      "Commit to target",
+      "Know the count"
+    ],
+    "progression": "Add baserunner/outs context or ask the pitcher to choose between two broad fastball targets, still without throwing.",
+    "safety": "No throwing required. Do not add pitches after the discussion. Any later throwing follows the planned workload and rest rules."
   },
   {
     "id": "BB-020",
     "category": "Pitching",
     "title": "Reset After a Miss",
-    "image": "020-drill.png"
+    "image": "020-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Baseball, glove, target net, coach",
+    "setup": "Use this reset routine only during an already-planned throwing session.",
+    "steps": [
+      "After a missed target, step away and pause.",
+      "Take one relaxed breath.",
+      "Choose one simple cue with the coach.",
+      "Recommit to the target before the next planned pitch."
+    ],
+    "cues": [
+      "Breathe",
+      "One cue",
+      "Next pitch",
+      "Stay constructive"
+    ],
+    "progression": "Catcher or coach can give brief location feedback, but the pitcher still uses only one reset cue.",
+    "safety": "Do not add pitches to “fix” a miss. Count all throws, follow pitch-count/rest rules, and stop for arm pain or fatigue."
   },
   {
     "id": "BB-021",
     "category": "Pitching Machine - Hitting",
     "title": "Machine Track & Call",
-    "image": "021-drill.png"
+    "image": "021-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs, protective screen",
+    "setup": "Adult operator sets the machine at comfortable, manufacturer-approved settings. Hitter wears a helmet and keeps the bat still.",
+    "steps": [
+      "Take a normal hitting stance.",
+      "Track each pitch from release through the strike zone without swinging.",
+      "Call ball or strike after the pitch passes.",
+      "Reset eyes to the release point."
+    ],
+    "cues": [
+      "Quiet head",
+      "Watch the full flight",
+      "Bat stays still",
+      "Decide after tracking"
+    ],
+    "progression": "Vary obvious strike/ball locations within comfortable settings; do not increase speed just to add difficulty.",
+    "safety": "Adult operation only. Keep the machine protected and distant. Stop the machine before retrieval or adjustments."
   },
   {
     "id": "BB-022",
     "category": "Pitching Machine - Hitting",
     "title": "Load on the Feed",
-    "image": "022-drill.png"
+    "image": "022-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs, protective screen",
+    "setup": "Use coach-tested machine settings. Hitter watches the feed/release cue and prepares without rushing.",
+    "steps": [
+      "Set the stance before the feed.",
+      "Use the feed cue to begin a smooth load.",
+      "Track the pitch and make a controlled swing.",
+      "Finish balanced and reset."
+    ],
+    "cues": [
+      "Smooth load",
+      "No rushing",
+      "Eyes on release",
+      "Balanced finish"
+    ],
+    "progression": "Alternate a take and a swing while keeping the same preparation.",
+    "safety": "Adult operation only. Clear the swing lane. Stop machine for retrieval or settings changes."
   },
   {
     "id": "BB-023",
     "category": "Pitching Machine - Hitting",
     "title": "Middle-Target Contact",
-    "image": "023-drill.png"
+    "image": "023-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs, target net",
+    "setup": "Place a broad center target in the hitting net and use comfortable machine settings.",
+    "steps": [
+      "Set a balanced stance.",
+      "Track the pitch into the hitting zone.",
+      "Make controlled contact toward the center target.",
+      "Reset completely before the next pitch."
+    ],
+    "cues": [
+      "See the ball",
+      "Solid contact",
+      "Balanced finish",
+      "Quality before power"
+    ],
+    "progression": "Reduce target size or score quality contact rather than increasing machine speed.",
+    "safety": "Helmet required. Adult operates machine. Stop machine before retrieval; keep batted-ball lane clear."
   },
   {
     "id": "BB-024",
     "category": "Pitching Machine - Hitting",
     "title": "Strike-Zone Decisions",
-    "image": "024-drill.png"
+    "image": "024-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs, protective screen",
+    "setup": "Adult operator uses comfortable settings with pitches intentionally located both inside and outside the hitter’s strike zone.",
+    "steps": [
+      "Prepare the same way for every pitch.",
+      "Track the pitch early.",
+      "Swing at strikes and take pitches outside the zone.",
+      "Reset before the next feed."
+    ],
+    "cues": [
+      "Read flight",
+      "Know your zone",
+      "Do not chase",
+      "Stay balanced"
+    ],
+    "progression": "Use simple count situations while keeping the same safe speed and locations.",
+    "safety": "Adult operation only. Never make a hitter reach for unsafe pitches. Stop machine for adjustments."
   },
   {
     "id": "BB-025",
     "category": "Pitching Machine - Hitting",
     "title": "Opposite-Field Contact",
-    "image": "025-drill.png"
+    "image": "025-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs, opposite-field target net",
+    "setup": "Use a suitable outer-half location and broad opposite-field target. Mirror the setup for opposite-handed hitters.",
+    "steps": [
+      "Set a balanced stance.",
+      "Track the outer-half pitch deeper.",
+      "Make controlled contact toward the opposite-field target.",
+      "Reset fully."
+    ],
+    "cues": [
+      "Let ball travel",
+      "Avoid reaching",
+      "Stay balanced",
+      "Use the whole field"
+    ],
+    "progression": "Narrow the target or randomize middle/outer locations without adding excessive speed.",
+    "safety": "Helmet required. Adult machine operation. Stop machine for adjustments/retrieval; clear hitting lane."
   },
   {
     "id": "BB-026",
     "category": "Pitching Machine - Hitting",
     "title": "Two-Strike Contact",
-    "image": "026-drill.png"
+    "image": "026-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs, protective screen",
+    "setup": "Treat each repetition as a two-strike count at comfortable machine settings.",
+    "steps": [
+      "Use the normal stance and preparation.",
+      "Track the pitch early.",
+      "Protect the strike zone without chasing obvious balls.",
+      "Prioritize solid fair contact and reset."
+    ],
+    "cues": [
+      "Compact swing",
+      "Track early",
+      "Contact over power",
+      "Do not chase"
+    ],
+    "progression": "Add simple count/location cues while keeping the total round short.",
+    "safety": "Adult operation only. Stop before fatigue changes mechanics. Machine off for adjustments/retrieval."
   },
   {
     "id": "BB-027",
     "category": "Pitching Machine - Hitting",
     "title": "Take One, Hit One",
-    "image": "027-drill.png"
+    "image": "027-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs",
+    "setup": "Use comfortable machine settings and alternate a take repetition with a swing repetition.",
+    "steps": [
+      "Prepare normally for the first pitch and take it while tracking fully.",
+      "Prepare the same way for the next pitch.",
+      "Make a controlled swing on the second pitch.",
+      "Repeat the take/hit pattern."
+    ],
+    "cues": [
+      "Same preparation",
+      "Watch flight",
+      "Stay balanced",
+      "Do not pre-decide mechanics"
+    ],
+    "progression": "Coach can call TAKE or HIT late in preparation once the pattern is consistent.",
+    "safety": "Adult operation only. Keep swing lane clear and stop machine before retrieval."
   },
   {
     "id": "BB-028",
     "category": "Pitching Machine - Hitting",
     "title": "Location Reset Round",
-    "image": "028-drill.png"
+    "image": "028-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs, protective screen",
+    "setup": "Create short location rounds. The machine is fully stopped before the adult changes location/settings.",
+    "steps": [
+      "Complete a short round at one location.",
+      "Stop and secure the machine.",
+      "Hitter waits outside the lane while the adult adjusts and test-feeds with players clear.",
+      "Resume only after settings are confirmed."
+    ],
+    "cues": [
+      "Stop first",
+      "Wait clear",
+      "Recheck settings",
+      "Adapt target"
+    ],
+    "progression": "Use two or three broad locations in separate rounds, not rapid unsafe changes.",
+    "safety": "Follow manufacturer shutdown/adjustment procedures. Adult operation only; test with players clear."
   },
   {
     "id": "BB-029",
     "category": "Pitching Machine - Hitting",
     "title": "Count-Based At-Bat",
-    "image": "029-drill.png"
+    "image": "029-drill.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs, count board",
+    "setup": "Coach announces a count before each pitch while the adult operator maintains comfortable settings.",
+    "steps": [
+      "Read the announced count.",
+      "Prepare with a simple plan.",
+      "Track the pitch and choose swing or take.",
+      "Update the count and reset."
+    ],
+    "cues": [
+      "Know the count",
+      "Read flight",
+      "Follow the plan",
+      "Stay within zone"
+    ],
+    "progression": "Add outs/baserunner context or a target objective without extending the round.",
+    "safety": "Adult operation only. Keep hitting lane clear. Stop machine before adjustment/retrieval."
   },
   {
     "id": "BB-030",
     "category": "Pitching Machine - Hitting",
     "title": "Quality-Contact Challenge",
-    "image": "030-drill.png"
+    "image": "030-drill.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Helmet, bat, pitching machine, baseballs, broad target net",
+    "setup": "Define “quality contact” before the round: balanced swing plus solid contact into a broad target area.",
+    "steps": [
+      "Set a balanced stance.",
+      "Track the pitch and make a controlled swing.",
+      "Score the rep for balance and solid contact, not distance.",
+      "Stop the round before fatigue changes mechanics."
+    ],
+    "cues": [
+      "Balance",
+      "Solid contact",
+      "Quality over power",
+      "Stop before fatigue"
+    ],
+    "progression": "Use a smaller target or a limited streak goal while preserving rest.",
+    "safety": "Adult operation only. Helmet required. Stop machine before retrieval and stop the drill if fatigue affects swing quality."
   },
   {
     "id": "BB-031",
     "category": "Pitching Machine - Catching",
     "title": "Center-Target Receiving",
-    "image": "031-drill.png"
+    "image": "031-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear, catcher mitt, pitching machine, baseballs, protective screen",
+    "setup": "Fully geared catcher sets a comfortable stance. Adult operator tests easy centered pitches with catcher clear.",
+    "steps": [
+      "Present a comfortable central mitt target.",
+      "Track each pitch into the mitt.",
+      "Secure the ball and reset before the next feed."
+    ],
+    "cues": [
+      "Quiet glove",
+      "Watch into mitt",
+      "Relaxed stance"
+    ],
+    "progression": "Add a second comfortable central height in a separate round.",
+    "safety": "No batter. Full fitted gear. Adult machine operation; stop machine before retrieval or adjustments."
   },
   {
     "id": "BB-032",
     "category": "Pitching Machine - Catching",
     "title": "High–Low Receiving",
-    "image": "032-drill.png"
+    "image": "032-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear, catcher mitt, pitching machine, baseballs",
+    "setup": "Use two comfortable reachable heights in separate rounds; machine is stopped before settings change.",
+    "steps": [
+      "Receive a short round at the first height.",
+      "Stop the machine and wait clear.",
+      "Adult changes/tests the setting.",
+      "Receive the second height and reset."
+    ],
+    "cues": [
+      "Small adjustments",
+      "Track flight",
+      "Avoid reaching"
+    ],
+    "progression": "Add modest lateral variation only after high/low receiving remains controlled.",
+    "safety": "No batter. Full gear. Adult operation only; pitches stay comfortably within reach."
   },
   {
     "id": "BB-033",
     "category": "Pitching Machine - Catching",
     "title": "Inside–Outside Receiving",
-    "image": "033-drill.png"
+    "image": "033-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear, catcher mitt, pitching machine, baseballs",
+    "setup": "Choose two modest lateral receiving targets that do not require lunging.",
+    "steps": [
+      "Receive a short round to one side.",
+      "Stop machine for location change.",
+      "Reset stance and receive the second side."
+    ],
+    "cues": [
+      "Balanced base",
+      "See the ball",
+      "Controlled glove"
+    ],
+    "progression": "Mix locations in a short round only after separate rounds are consistent.",
+    "safety": "No batter. Full gear. Adult operation; keep pitches within comfortable receiving range."
   },
   {
     "id": "BB-034",
     "category": "Pitching Machine - Catching",
     "title": "Receive–Secure–Transfer",
-    "image": "034-drill.png"
+    "image": "034-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Full catcher gear, catcher mitt, pitching machine, baseballs",
+    "setup": "Use easy centered feeds. This drill ends at the transfer; no throw is made.",
+    "steps": [
+      "Receive the pitch into the mitt.",
+      "Secure the baseball first.",
+      "Bring mitt and throwing hand together near the chest.",
+      "Transfer smoothly, then reset without throwing."
+    ],
+    "cues": [
+      "Secure first",
+      "Smooth exchange",
+      "No rushing"
+    ],
+    "progression": "Add dry foot alignment after the transfer without adding a throw.",
+    "safety": "No batter and no throw. Full gear. Stop machine before retrieving baseballs."
   },
   {
     "id": "BB-035",
     "category": "Pitching Machine - Catching",
     "title": "Receive–Rise–Reset",
-    "image": "035-drill.png"
+    "image": "035-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Full catcher gear, catcher mitt, pitching machine, baseballs",
+    "setup": "Provide clear standing space behind the catcher and easy central feeds.",
+    "steps": [
+      "Receive and secure the pitch.",
+      "Bring feet underneath the body.",
+      "Rise under control while holding the ball securely.",
+      "Reset fully before the next feed."
+    ],
+    "cues": [
+      "Feet under body",
+      "Stand balanced",
+      "Secure first"
+    ],
+    "progression": "Add a dry transfer after standing, still without throwing.",
+    "safety": "No batter or throw. Feed only when catcher signals ready; stop machine before retrieval."
   },
   {
     "id": "BB-036",
     "category": "Defense & Fielding",
     "title": "Ready Position & First Step",
-    "image": "036-drill.png"
+    "image": "036-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Glove, two cones or clear field space",
+    "setup": "Use a clear flat area. Player begins in a relaxed athletic ready position.",
+    "steps": [
+      "Set feet comfortably with soft knees and glove ready.",
+      "Coach points left or right.",
+      "Take a small first step toward the cue.",
+      "Stop, rebalance and reset."
+    ],
+    "cues": [
+      "Eyes up",
+      "Soft knees",
+      "Move on cue"
+    ],
+    "progression": "Add a gently rolled ball after first-step movement is controlled.",
+    "safety": "One active fielder per lane. No diving or collisions."
   },
   {
     "id": "BB-037",
     "category": "Defense & Fielding",
     "title": "Roll–Field–Freeze",
-    "image": "037-drill.png"
+    "image": "037-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Glove, soft baseball/training ball, coach",
+    "setup": "Coach stands 8–10 feet away and makes gentle ground rolls.",
+    "steps": [
+      "Move feet behind the rolling ball.",
+      "Lower the glove in front of the body.",
+      "Field and secure the ball.",
+      "Freeze balanced, then return ball only when directed."
+    ],
+    "cues": [
+      "Glove down",
+      "Watch into glove",
+      "Secure gently"
+    ],
+    "progression": "Add a controlled set position after the freeze, without throwing.",
+    "safety": "Gentle rolls only. Keep lane clear; no diving."
   },
   {
     "id": "BB-038",
     "category": "Defense & Fielding",
     "title": "Side-to-Side Grounders",
-    "image": "038-drill.png"
+    "image": "038-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, soft baseballs, two cones, coach",
+    "setup": "Place two cones about 8 feet apart with the fielder centered.",
+    "steps": [
+      "Coach rolls a manageable ball to either side.",
+      "Move early to get the body behind the ball.",
+      "Field in front and secure.",
+      "Reset to center without throwing."
+    ],
+    "cues": [
+      "Move early",
+      "Stay controlled",
+      "Field in front"
+    ],
+    "progression": "Add a set-to-throw footwork finish without actually throwing.",
+    "safety": "One active fielder. Keep rolls within reach; no diving."
   },
   {
     "id": "BB-039",
     "category": "Defense & Fielding",
     "title": "Field–Set–Throw",
-    "image": "039-drill.png"
+    "image": "039-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, coach, target net",
+    "setup": "Use a gentle roller and a nearby target net in a clear throwing lane.",
+    "steps": [
+      "Field and secure the ground ball.",
+      "Set the feet toward the target.",
+      "Step with the opposite foot and make an easy accurate throw.",
+      "Reset fully."
+    ],
+    "cues": [
+      "Secure first",
+      "Step toward target",
+      "Accuracy before speed"
+    ],
+    "progression": "Increase distance slightly within the player’s planned throwing workload.",
+    "safety": "Warm up first. Count drill throws in total workload; stop for arm pain/fatigue."
   },
   {
     "id": "BB-040",
     "category": "Defense & Fielding",
     "title": "Drop-Step Fly-Ball Tracking",
-    "image": "040-drill.png"
+    "image": "040-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, soft baseballs, coach, clear outfield space",
+    "setup": "Coach uses gentle manageable fly-ball tosses in a clear lane.",
+    "steps": [
+      "On cue, turn the hips and run diagonally toward the ball.",
+      "Track while running side-on; do not backpedal blindly.",
+      "Settle under the ball and catch, or allow a bounce if unsafe."
+    ],
+    "cues": [
+      "Turn, do not backpedal",
+      "Track ball",
+      "Call it"
+    ],
+    "progression": "Vary left/right direction with one active fielder at a time.",
+    "safety": "No diving or collisions. Use manageable tosses and clear landing/running space."
   },
   {
     "id": "BB-041",
     "category": "Defense & Fielding",
     "title": "Backhand Ground-Ball Control",
-    "image": "041-drill.png"
+    "image": "041-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Glove, soft baseballs, coach",
+    "setup": "For a right-handed thrower with glove on left hand, coach rolls manageable balls to the player’s right.",
+    "steps": [
+      "Move feet toward the roller.",
+      "Stay low and reach the left-hand glove across the body.",
+      "Field on the backhand side and secure.",
+      "Reset without throwing."
+    ],
+    "cues": [
+      "Move feet",
+      "Stay low",
+      "Watch into glove"
+    ],
+    "progression": "Add a controlled set position after securing the backhand.",
+    "safety": "Keep balls within reachable range. No forced stretches or diving."
   },
   {
     "id": "BB-042",
     "category": "Defense & Fielding",
     "title": "Slow Roller Approach",
-    "image": "042-drill.png"
+    "image": "042-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Glove, soft baseballs, coach",
+    "setup": "Coach rolls slow balls into a clear infield lane.",
+    "steps": [
+      "Approach the ball under control.",
+      "Shorten steps as the ball nears.",
+      "Field with glove down and secure.",
+      "Stop balanced and reset."
+    ],
+    "cues": [
+      "Control approach",
+      "Glove down",
+      "Secure first"
+    ],
+    "progression": "Add a short underhand feed after the pickup.",
+    "safety": "One active fielder; no charging through other players or diving."
   },
   {
     "id": "BB-043",
     "category": "Defense & Fielding",
     "title": "Underhand Feed to Base",
-    "image": "043-drill.png"
+    "image": "043-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Gloves, soft baseball, flat base marker",
+    "setup": "Fielder and partner are safely separated near a flat base marker.",
+    "steps": [
+      "Field or start with a secured ball.",
+      "Step toward the partner.",
+      "Show the ball and make a gentle underhand feed.",
+      "Partner receives and both reset."
+    ],
+    "cues": [
+      "Show ball",
+      "Step toward partner",
+      "Soft feed"
+    ],
+    "progression": "Add a slow approach before the feed or rotate feeder/receiver roles.",
+    "safety": "Confirm partner is ready. Clear feed lane; avoid close contact around the base."
   },
   {
     "id": "BB-044",
     "category": "Defense & Fielding",
     "title": "Relay Alignment & Turn",
-    "image": "044-drill.png"
+    "image": "044-drill.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "3+",
+    "equipment": "Gloves, baseball, three-player relay line",
+    "setup": "Place outfielder, relay and target in a straight line at comfortable throwing distances.",
+    "steps": [
+      "Relay aligns between outfielder and target.",
+      "Receive securely.",
+      "Turn and set feet toward the target.",
+      "Make an easy accurate relay within workload."
+    ],
+    "cues": [
+      "Align first",
+      "Communicate",
+      "Set feet"
+    ],
+    "progression": "Add coach-called target direction or a second relay station while controlling throws.",
+    "safety": "Warm up first. All throws count toward workload. Keep throwing lanes clear."
   },
   {
     "id": "BB-045",
     "category": "Defense & Fielding",
     "title": "Backup the Throw",
-    "image": "045-drill.png"
+    "image": "045-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Gloves, base marker, coach",
+    "setup": "Use a receiver at the base and a backup fielder positioned safely beyond the base in the throw extension.",
+    "steps": [
+      "Coach cues the play direction.",
+      "Backup moves to safe depth behind the target.",
+      "Maintain a clear runner lane.",
+      "Reset; begin without live throws."
+    ],
+    "cues": [
+      "Anticipate",
+      "Safe depth",
+      "Stay out of runner path"
+    ],
+    "progression": "Add easy planned throws after positioning is understood, still without a live runner.",
+    "safety": "No live runner/tag during teaching phase. Keep runner lane unobstructed."
   },
   {
     "id": "BB-046",
     "category": "Pitching Machine - Fly Balls",
     "title": "Machine Centered Fly Read",
-    "image": "046-drill.png"
+    "image": "046-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fly-ball-rated machine, operator protection",
+    "setup": "Adult operator uses a fly-ball-rated machine in a clear fielding lane at manufacturer-approved settings.",
+    "steps": [
+      "Read the launch and move toward the center flight path.",
+      "Turn and run rather than blind backpedal.",
+      "Settle under the ball and catch under control."
+    ],
+    "cues": [
+      "Read flight",
+      "Move early",
+      "Stay controlled"
+    ],
+    "progression": "Vary depth slightly while keeping the same safe direction and manageable height.",
+    "safety": "Adult machine operation only. One active fielder; no diving. Stop machine before retrieval/adjustment."
   },
   {
     "id": "BB-047",
     "category": "Pitching Machine - Fly Balls",
     "title": "Machine Drop-Step Left",
-    "image": "047-drill.png"
+    "image": "047-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fly-ball-rated machine, operator protection",
+    "setup": "Adult operator uses a fly-ball-rated machine in a clear fielding lane at manufacturer-approved settings.",
+    "steps": [
+      "Read the launch and move toward the player’s left flight path.",
+      "Turn and run rather than blind backpedal.",
+      "Settle under the ball and catch under control."
+    ],
+    "cues": [
+      "Read flight",
+      "Move early",
+      "Stay controlled"
+    ],
+    "progression": "Vary depth slightly while keeping the same safe direction and manageable height.",
+    "safety": "Adult machine operation only. One active fielder; no diving. Stop machine before retrieval/adjustment."
   },
   {
     "id": "BB-048",
     "category": "Pitching Machine - Fly Balls",
     "title": "Machine Drop-Step Right",
-    "image": "048-drill.png"
+    "image": "048-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fly-ball-rated machine, operator protection",
+    "setup": "Adult operator uses a fly-ball-rated machine in a clear fielding lane at manufacturer-approved settings.",
+    "steps": [
+      "Read the launch and move toward the player’s right flight path.",
+      "Turn and run rather than blind backpedal.",
+      "Settle under the ball and catch under control."
+    ],
+    "cues": [
+      "Read flight",
+      "Move early",
+      "Stay controlled"
+    ],
+    "progression": "Vary depth slightly while keeping the same safe direction and manageable height.",
+    "safety": "Adult machine operation only. One active fielder; no diving. Stop machine before retrieval/adjustment."
   },
   {
     "id": "BB-049",
     "category": "Pitching Machine - Fly Balls",
     "title": "Machine Angle & Reset",
-    "image": "049-drill.png"
+    "image": "049-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fly-ball-rated machine, operator protection",
+    "setup": "Adult operator uses a fly-ball-rated machine in a clear fielding lane at manufacturer-approved settings.",
+    "steps": [
+      "Complete a short round at one selected angle.",
+      "Stop and secure the machine.",
+      "Fielder waits clear while adult adjusts and test-launches with players clear.",
+      "Resume only after settings are confirmed."
+    ],
+    "cues": [
+      "Stop first",
+      "Wait clear",
+      "Recheck settings"
+    ],
+    "progression": "Use one additional broad angle in a separate round.",
+    "safety": "Adult operation only. Stop machine before adjustment or retrieval; follow manufacturer procedures."
   },
   {
     "id": "BB-050",
     "category": "Pitching Machine - Fly Balls",
     "title": "Machine Catch & Crow-Hop",
-    "image": "050-drill.png"
+    "image": "050-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fly-ball-rated machine, operator protection",
+    "setup": "Adult operator uses a fly-ball-rated machine in a clear fielding lane at manufacturer-approved settings.",
+    "steps": [
+      "Track and catch a manageable fly.",
+      "Secure the baseball first.",
+      "Rehearse a controlled crow-hop toward a target.",
+      "Reset without throwing."
+    ],
+    "cues": [
+      "Catch first",
+      "Secure ball",
+      "Balanced footwork"
+    ],
+    "progression": "Add an easy planned throw only if appropriate to throwing workload.",
+    "safety": "No throw required. Stop machine before retrieval/adjustment; one active fielder."
   },
   {
     "id": "BB-051",
     "category": "Coach-Hit Fly Balls",
     "title": "Fungo Center-Field Read",
-    "image": "051-drill.png"
+    "image": "051-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fungo bat, coach protective headgear",
+    "setup": "Helmeted coach uses a fungo bat from a designated clear hitting station with one active fielder in the lane.",
+    "steps": [
+      "Watch coach contact and read the flight.",
+      "Take a direct controlled route to the ball.",
+      "Settle for the catch; let it bounce if the play becomes unsafe."
+    ],
+    "cues": [
+      "Watch contact",
+      "Track flight",
+      "Control route"
+    ],
+    "progression": "Vary left/right or shallow/deep location in manageable increments.",
+    "safety": "Helmeted coach in clear swing station. One active fielder unless drill specifies priority; no diving."
   },
   {
     "id": "BB-052",
     "category": "Coach-Hit Fly Balls",
     "title": "Fungo Left–Right Routes",
-    "image": "052-drill.png"
+    "image": "052-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fungo bat, coach protective headgear",
+    "setup": "Helmeted coach uses a fungo bat from a designated clear hitting station with one active fielder in the lane.",
+    "steps": [
+      "Watch coach contact and read the flight.",
+      "Take a direct controlled route to the ball.",
+      "Settle for the catch; let it bounce if the play becomes unsafe."
+    ],
+    "cues": [
+      "Watch contact",
+      "Track flight",
+      "Control route"
+    ],
+    "progression": "Vary left/right or shallow/deep location in manageable increments.",
+    "safety": "Helmeted coach in clear swing station. One active fielder unless drill specifies priority; no diving."
   },
   {
     "id": "BB-053",
     "category": "Coach-Hit Fly Balls",
     "title": "Fungo Shallow-Fly Approach",
-    "image": "053-drill.png"
+    "image": "053-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fungo bat, coach protective headgear",
+    "setup": "Helmeted coach uses a fungo bat from a designated clear hitting station with one active fielder in the lane.",
+    "steps": [
+      "Watch coach contact and read the flight.",
+      "Take a direct controlled route to the ball.",
+      "Settle for the catch; let it bounce if the play becomes unsafe."
+    ],
+    "cues": [
+      "Watch contact",
+      "Track flight",
+      "Control route"
+    ],
+    "progression": "Vary left/right or shallow/deep location in manageable increments.",
+    "safety": "Helmeted coach in clear swing station. One active fielder unless drill specifies priority; no diving."
   },
   {
     "id": "BB-054",
     "category": "Coach-Hit Fly Balls",
     "title": "Fungo Deep-Fly Turn & Run",
-    "image": "054-drill.png"
+    "image": "054-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fungo bat, coach protective headgear",
+    "setup": "Helmeted coach uses a fungo bat from a designated clear hitting station with one active fielder in the lane.",
+    "steps": [
+      "Watch coach contact and read the flight.",
+      "Take a direct controlled route to the ball.",
+      "Settle for the catch; let it bounce if the play becomes unsafe."
+    ],
+    "cues": [
+      "Watch contact",
+      "Track flight",
+      "Control route"
+    ],
+    "progression": "Vary left/right or shallow/deep location in manageable increments.",
+    "safety": "Helmeted coach in clear swing station. One active fielder unless drill specifies priority; no diving."
   },
   {
     "id": "BB-055",
     "category": "Coach-Hit Fly Balls",
     "title": "Fungo Call & Yield",
-    "image": "055-drill.png"
+    "image": "055-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Glove, baseballs, fungo bat, coach protective headgear",
+    "setup": "Helmeted coach uses a fungo bat from a designated clear hitting station with one active fielder in the lane.",
+    "steps": [
+      "Coach assigns priority before the rep.",
+      "Priority fielder calls early and takes the direct route.",
+      "Second fielder yields and backs up at safe separation."
+    ],
+    "cues": [
+      "Call early",
+      "Respect priority",
+      "Keep separation"
+    ],
+    "progression": "Vary ball direction while preserving priority rules and nonintersecting routes.",
+    "safety": "Clear coach swing zone. No collisions or diving; wait until field is clear before the next ball."
   },
   {
     "id": "BB-056",
     "category": "Catcher Skills",
     "title": "Gear Check & Ready Stance",
-    "image": "056-drill.png"
+    "image": "056-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Full fitted catcher helmet/mask with throat protection, chest protector, shin guards, mitt",
+    "setup": "Coach checks gear fit before any ball work.",
+    "steps": [
+      "Check helmet/mask, throat protection, chest protector and shin guards.",
+      "Settle into a comfortable receiving stance.",
+      "Hold briefly, stand and reset."
+    ],
+    "cues": [
+      "Comfort before depth",
+      "Balanced feet",
+      "Eyes forward"
+    ],
+    "progression": "Add gentle dry mitt-target work after the stance is comfortable.",
+    "safety": "No ball required. Avoid prolonged squats and stop for pain/fatigue."
   },
   {
     "id": "BB-057",
     "category": "Catcher Skills",
     "title": "Soft-Toss Mitt Target",
-    "image": "057-drill.png"
+    "image": "057-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear, catcher mitt, soft training ball",
+    "setup": "Coach stands 6–8 feet away with no batter present.",
+    "steps": [
+      "Catcher presents a comfortable mitt target.",
+      "Coach makes a gentle underhand toss.",
+      "Track the soft ball into the mitt and secure it.",
+      "Reset throwing hand safely."
+    ],
+    "cues": [
+      "Soft glove",
+      "Track ball",
+      "Protect throwing hand"
+    ],
+    "progression": "Vary the toss slightly within comfortable reach.",
+    "safety": "No batter. Full fitted gear; gentle soft-ball tosses only."
   },
   {
     "id": "BB-058",
     "category": "Catcher Skills",
     "title": "Dry Blocking Position",
-    "image": "058-drill.png"
+    "image": "058-drill.png",
+    "level": "Development",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Full catcher gear, secured padded mat",
+    "setup": "Use a padded surface and no ball.",
+    "steps": [
+      "Begin in a comfortable ready stance.",
+      "Lower knees gently to the padded surface.",
+      "Cover the gap with the mitt and tuck the chin.",
+      "Stand carefully and reset."
+    ],
+    "cues": [
+      "Chin tucked",
+      "Cover gap",
+      "No hard knee drops"
+    ],
+    "progression": "Add a gentle foam-ball roll only after dry blocking is comfortable.",
+    "safety": "Qualified supervision. No hard knee drops; stop for knee/back pain."
   },
   {
     "id": "BB-059",
     "category": "Catcher Skills",
     "title": "Soft-Ball Block & Find",
-    "image": "059-drill.png"
+    "image": "059-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear, padded mat, foam ball, coach",
+    "setup": "Coach gently rolls a foam ball toward the middle; no batter.",
+    "steps": [
+      "Move into the rehearsed blocking position.",
+      "Keep the foam ball close in front.",
+      "Locate the stopped ball before moving.",
+      "Stand and reset."
+    ],
+    "cues": [
+      "Protect hands",
+      "Keep ball near",
+      "Find before moving"
+    ],
+    "progression": "Add a modest lateral roll after center blocks are controlled.",
+    "safety": "No batter. Gentle ground rolls only; padded surface and full gear required."
   },
   {
     "id": "BB-060",
     "category": "Catcher Skills",
     "title": "Mask-Off Pop-Up Tracking",
-    "image": "060-drill.png"
+    "image": "060-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear with compatible removable mask/helmet system, soft ball, coach",
+    "setup": "Use a clear area with no batter or other players in the route.",
+    "steps": [
+      "Locate the gentle pop-up first.",
+      "Handle the removable mask as taught by the coach while helmet protection remains appropriate.",
+      "Place the mask clear of the movement route.",
+      "Move under control to catch the soft ball."
+    ],
+    "cues": [
+      "Find ball first",
+      "Clear mask",
+      "Move under control"
+    ],
+    "progression": "Vary pop-up direction slightly while preserving clear space.",
+    "safety": "Qualified coach supervision. Use compatible protective equipment and soft balls; no batter."
   },
   {
     "id": "BB-061",
     "category": "Catcher Skills",
     "title": "Lateral Block Rehearsal",
-    "image": "061-drill.png"
+    "image": "061-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear, padded surface",
+    "setup": "No ball is used. Catcher has room to move a short distance laterally.",
+    "steps": [
+      "Move a small distance to one side.",
+      "Lower gently into the blocking position.",
+      "Cover the gap and keep hands protected.",
+      "Stand, reset and repeat other side."
+    ],
+    "cues": [
+      "Body behind path",
+      "Protect hands",
+      "No hard knee drops"
+    ],
+    "progression": "Add gentle foam-ball rolls after dry movement is comfortable.",
+    "safety": "Padded surface and full gear. Stop for pain/fatigue."
   },
   {
     "id": "BB-062",
     "category": "Catcher Skills",
     "title": "Bunt Approach & Pickup",
-    "image": "062-drill.png"
+    "image": "062-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear, stationary soft ball, home-plate area",
+    "setup": "Place a stationary soft ball a short distance in front of home; no batter.",
+    "steps": [
+      "Rise and locate the ball.",
+      "Approach under control with short steps.",
+      "Secure the pickup with mitt and hand.",
+      "Turn toward a target without throwing."
+    ],
+    "cues": [
+      "Locate first",
+      "Secure pickup",
+      "Set feet"
+    ],
+    "progression": "Add a dry throwing alignment after turning, still without throwing.",
+    "safety": "No batter, runner or live throw. Keep plate area clear."
   },
   {
     "id": "BB-063",
     "category": "Catcher Skills",
     "title": "Throw-Down Footwork",
-    "image": "063-drill.png"
+    "image": "063-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear, mitt, target marker; no throwing",
+    "setup": "Use dry footwork toward a second-base target marker.",
+    "steps": [
+      "Rehearse the receive position.",
+      "Rise and make a smooth transfer.",
+      "Align the feet toward the target.",
+      "Freeze balanced without throwing."
+    ],
+    "cues": [
+      "Smooth exchange",
+      "Feet toward target",
+      "Balance before speed"
+    ],
+    "progression": "Add an easy throw only within the catcher’s planned throwing workload.",
+    "safety": "Dry reps first. Track catcher throwing workload and stop for arm pain/fatigue."
   },
   {
     "id": "BB-064",
     "category": "Catcher Skills",
     "title": "Tag Position — No Runner",
-    "image": "064-drill.png"
+    "image": "064-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Full catcher gear, soft ball, padded tag target",
+    "setup": "Keep the runner lane clearly unobstructed; no runner is present.",
+    "steps": [
+      "Secure the soft ball in the mitt.",
+      "Position beside home without blocking the lane.",
+      "Make a short controlled tag to the padded target.",
+      "Reset."
+    ],
+    "cues": [
+      "Secure ball",
+      "No plate blocking",
+      "Controlled reach"
+    ],
+    "progression": "Add verbal game cues, still without a live runner.",
+    "safety": "No runner/live tag. Follow league obstruction/collision rules."
   },
   {
     "id": "BB-065",
     "category": "Catcher Skills",
     "title": "Call the Play & Reset",
-    "image": "065-drill.png"
+    "image": "065-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Coach, catcher gear, situation board",
+    "setup": "Use dry game situations with no ball required.",
+    "steps": [
+      "Coach states outs and runners.",
+      "Catcher identifies the likely play.",
+      "Call responsibilities clearly.",
+      "Confirm the plan and reset."
+    ],
+    "cues": [
+      "Know outs",
+      "Speak clearly",
+      "Confirm plan"
+    ],
+    "progression": "Add more complex runner/out situations without adding throws.",
+    "safety": "Communication drill only; no throwing required."
   },
   {
     "id": "BB-066",
     "category": "Pitcher-Catcher",
     "title": "Agree–Acknowledge–Pitch",
-    "image": "066-drill.png"
+    "image": "066-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Warmed-up pitcher and fully geared catcher use a suitable distance with no batter.",
+    "steps": [
+      "Agree on a simple fastball sign.",
+      "Pitcher acknowledges the sign.",
+      "Catcher presents a comfortable target.",
+      "Throw an easy planned pitch only when both are ready."
+    ],
+    "cues": [
+      "Confirm before throwing",
+      "Ready target",
+      "Easy effort"
+    ],
+    "progression": "Use two broad fastball targets without increasing total planned pitches.",
+    "safety": "Count every pitch and follow age-specific workload/rest rules. Stop for arm pain/fatigue."
   },
   {
     "id": "BB-067",
     "category": "Pitcher-Catcher",
     "title": "Target Hold & Receive",
-    "image": "067-drill.png"
+    "image": "067-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Warmed-up pair with full catcher gear and a clear pitching lane.",
+    "steps": [
+      "Catcher presents a quiet central target.",
+      "Pitcher delivers an easy planned fastball.",
+      "Catcher tracks into the mitt and secures.",
+      "Both reset."
+    ],
+    "cues": [
+      "Quiet target",
+      "Smooth rhythm",
+      "Watch into glove"
+    ],
+    "progression": "Move between two broad comfortable targets within planned workload.",
+    "safety": "No batter. Count pitches and follow rest rules."
   },
   {
     "id": "BB-068",
     "category": "Pitcher-Catcher",
     "title": "Ready for the Return",
-    "image": "068-drill.png"
+    "image": "068-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Pitcher and fully geared catcher use a clear return-throw lane.",
+    "steps": [
+      "Catcher secures the pitch.",
+      "Wait until pitcher faces the catcher.",
+      "Pitcher shows a ready glove.",
+      "Make an easy return throw."
+    ],
+    "cues": [
+      "Eye contact",
+      "Ready glove",
+      "Easy return"
+    ],
+    "progression": "Rehearse ready cues dry before using them during planned pitching.",
+    "safety": "Track catcher return throws and never throw to an unready partner."
   },
   {
     "id": "BB-069",
     "category": "Pitcher-Catcher",
     "title": "Reset Together",
-    "image": "069-drill.png"
+    "image": "069-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Pair and coach; no throwing is needed for the reset rehearsal.",
+    "steps": [
+      "After a simulated miss, both pause.",
+      "Take a breath.",
+      "Agree on one simple cue.",
+      "Reset for the next planned pitch."
+    ],
+    "cues": [
+      "Stay calm",
+      "One cue",
+      "Next pitch"
+    ],
+    "progression": "Use the same brief reset during the scheduled bullpen.",
+    "safety": "Do not add pitches because of misses. Rest as needed."
   },
   {
     "id": "BB-070",
     "category": "Pitcher-Catcher",
     "title": "Pitch–Field–Ready",
-    "image": "070-drill.png"
+    "image": "070-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Warmed-up pair, full catcher gear and clear pitching/fielding space.",
+    "steps": [
+      "Throw an easy planned pitch.",
+      "Pitcher finishes naturally.",
+      "Pitcher regains balance into fielding-ready stance.",
+      "Catcher secures the ball."
+    ],
+    "cues": [
+      "Finish naturally",
+      "Regain balance",
+      "Eyes forward"
+    ],
+    "progression": "Coach can point to a simulated batted-ball direction after the pitch, without adding a throw.",
+    "safety": "Count planned pitches; stop for arm pain/fatigue."
   },
   {
     "id": "BB-071",
     "category": "Pitcher-Catcher",
     "title": "Count & Location Huddle",
-    "image": "071-drill.png"
+    "image": "071-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Coach, pitcher, catcher and simple count/target board; no ball required.",
+    "steps": [
+      "Coach announces a count.",
+      "Pair agrees on a broad fastball location.",
+      "Explain the plan briefly.",
+      "Reset for a new scenario."
+    ],
+    "cues": [
+      "Shared plan",
+      "Simple language",
+      "Confirm target"
+    ],
+    "progression": "Add outs/baserunners to the discussion with no additional throws.",
+    "safety": "Discussion only; do not extend the throwing session."
   },
   {
     "id": "BB-072",
     "category": "Pitcher-Catcher",
     "title": "Two-Zone Partner Command",
-    "image": "072-drill.png"
+    "image": "072-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Warmed-up pair with two comfortable broad target zones.",
+    "steps": [
+      "Agree on zone A or B.",
+      "Catcher presents the target.",
+      "Pitcher makes an easy planned fastball.",
+      "Catcher gives brief location feedback."
+    ],
+    "cues": [
+      "Agree first",
+      "Accuracy before speed",
+      "Useful feedback"
+    ],
+    "progression": "Randomize A/B calls within the existing pitch plan.",
+    "safety": "No extra pitches for misses. Follow workload/rest rules."
   },
   {
     "id": "BB-073",
     "category": "Pitcher-Catcher",
     "title": "No-Ball Bunt Responsibility",
-    "image": "073-drill.png"
+    "image": "073-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Coach, pitcher, full-gear catcher and stationary soft-ball markers near home; no live pitch.",
+    "steps": [
+      "Coach points to a marker.",
+      "Pitcher and catcher call who would field.",
+      "Call who would cover.",
+      "Walk through one role at a time."
+    ],
+    "cues": [
+      "Call early",
+      "Confirm roles",
+      "Avoid convergence"
+    ],
+    "progression": "Change marker locations or game situation while staying at walking pace.",
+    "safety": "No batter, runner, live pitch or throw."
   },
   {
     "id": "BB-074",
     "category": "Pitcher-Catcher",
     "title": "Cover Home Walk-Through",
-    "image": "074-drill.png"
+    "image": "074-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Pair, flat home marker and stationary ball behind plate; no runner.",
+    "steps": [
+      "Catcher walks to retrieve the stationary ball.",
+      "Pitcher walks to a safe receiving spot beside home.",
+      "Keep the runner lane clear.",
+      "Mime the feed without throwing."
+    ],
+    "cues": [
+      "Communicate",
+      "Clear runner lane",
+      "Move under control"
+    ],
+    "progression": "Add verbal third-base runner cues, still without a live runner/tag.",
+    "safety": "No runner, tag or live throw. Follow collision/obstruction rules."
   },
   {
     "id": "BB-075",
     "category": "Pitcher-Catcher",
     "title": "Pitch-by-Pitch Feedback",
-    "image": "075-drill.png"
+    "image": "075-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Baseball, pitcher glove, full catcher gear, catcher mitt",
+    "setup": "Use during a scheduled bullpen with coach and simple location chart.",
+    "steps": [
+      "Catcher receives the planned pitch.",
+      "Describe where the pitch arrived.",
+      "Pitcher chooses one adjustment with coach guidance.",
+      "Continue only with the planned sequence."
+    ],
+    "cues": [
+      "Describe location",
+      "Stay constructive",
+      "One adjustment"
+    ],
+    "progression": "Use count scenarios while keeping feedback brief.",
+    "safety": "Do not extend the session. Follow pitch-count/rest rules and stop for arm pain/fatigue."
   },
   {
     "id": "BB-076",
     "category": "Baserunning",
     "title": "Home-to-First Acceleration",
-    "image": "076-drill.png"
+    "image": "076-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, flat first-base marker, clear running lane",
+    "setup": "Create a straight home-to-first lane with a generous clear runout beyond first.",
+    "steps": [
+      "Start in a ready stance.",
+      "Accelerate smoothly toward first.",
+      "Run through the marker without stopping on it.",
+      "Slow down safely in the runout and walk back."
+    ],
+    "cues": [
+      "Eyes forward",
+      "Relaxed arms",
+      "Smooth slowdown"
+    ],
+    "progression": "Add a coach timing cue or start from a simulated swing finish without a bat.",
+    "safety": "Helmet on. One runner per lane. Keep the runout clear."
   },
   {
     "id": "BB-077",
     "category": "Baserunning",
     "title": "Run Through First",
-    "image": "077-drill.png"
+    "image": "077-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, first-base marker, clear 20-foot runout",
+    "setup": "Use a secure/flat first-base marker and a clear straight lane beyond it.",
+    "steps": [
+      "Accelerate toward first.",
+      "Touch first in stride; do not jump onto the base.",
+      "Continue straight through the base.",
+      "Decelerate beyond the base and return directly."
+    ],
+    "cues": [
+      "Touch base",
+      "Run through",
+      "Decelerate"
+    ],
+    "progression": "Add a visual finish marker in the runout to reinforce running through first.",
+    "safety": "Helmet on. Clear runout. No sliding, live throws or tags."
   },
   {
     "id": "BB-078",
     "category": "Baserunning",
     "title": "Round First Under Control",
-    "image": "078-drill.png"
+    "image": "078-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Helmet, home/first/second markers, coach",
+    "setup": "Set correct base markers with no fielders in the running path.",
+    "steps": [
+      "Run from home toward first.",
+      "Touch first and use a smooth curve toward second on the extra-base cue.",
+      "Locate the coach after first.",
+      "Continue or shut down under control."
+    ],
+    "cues": [
+      "Smooth curve",
+      "Touch the bag",
+      "Look to coach"
+    ],
+    "progression": "Add coach hold/go decisions after first.",
+    "safety": "Helmet on. One runner at a time; keep basepath clear."
   },
   {
     "id": "BB-079",
     "category": "Baserunning",
     "title": "Primary Lead & Return",
-    "image": "079-drill.png"
+    "image": "079-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, base marker, coach",
+    "setup": "Use only where local league rules permit leads. No live throws.",
+    "steps": [
+      "Take a short coach-set primary lead.",
+      "Keep feet balanced and body ready.",
+      "Return on the coach cue without diving.",
+      "Reset on the base."
+    ],
+    "cues": [
+      "Know league rules",
+      "Balanced feet",
+      "Controlled return"
+    ],
+    "progression": "Add a direction cue toward second or back to first at walking/jogging pace.",
+    "safety": "No live throws, tags or dives. Follow local lead-off rules."
   },
   {
     "id": "BB-080",
     "category": "Baserunning",
     "title": "Secondary Lead & Reset",
-    "image": "080-drill.png"
+    "image": "080-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, base marker, coach",
+    "setup": "Coach simulates a delivery and uses the league-legal release cue.",
+    "steps": [
+      "Start connected to the base as required by local rules.",
+      "On the legal cue, take a small secondary lead.",
+      "Avoid drifting too far from the base.",
+      "Return promptly on reset cue."
+    ],
+    "cues": [
+      "Watch delivery",
+      "Follow league rules",
+      "Do not drift"
+    ],
+    "progression": "Add hold/advance verbal decisions without live throws.",
+    "safety": "No live throws/tags. Follow local release and lead-off rules."
   },
   {
     "id": "BB-081",
     "category": "Baserunning",
     "title": "Read the Ball in the Dirt",
-    "image": "081-drill.png"
+    "image": "081-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, base marker, coach situation board",
+    "setup": "Use a dry “secured/loose” catcher-ball scenario with no live pitch.",
+    "steps": [
+      "Coach calls secured or loose.",
+      "Runner identifies ball distance, outs and coach position.",
+      "State hold or advance.",
+      "Walk through the decision."
+    ],
+    "cues": [
+      "Read distance and outs",
+      "Locate ball",
+      "Do not guess"
+    ],
+    "progression": "Add different out counts or base positions to the dry scenario.",
+    "safety": "No live pitch, tag or slide. Loose ball does not automatically mean advance."
   },
   {
     "id": "BB-082",
     "category": "Baserunning",
     "title": "First-to-Third Read",
-    "image": "082-drill.png"
+    "image": "082-drill.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Helmet, first/second/third markers, third-base coach",
+    "setup": "Use an unobstructed diamond and a simulated outfield hit.",
+    "steps": [
+      "Begin at first.",
+      "Run through and touch second.",
+      "Locate the third-base coach early.",
+      "Hold or continue to third on the cue."
+    ],
+    "cues": [
+      "Touch second",
+      "Find coach early",
+      "Stay controlled"
+    ],
+    "progression": "Vary simulated ball location so the third-base decision changes.",
+    "safety": "Helmet on. Clear lanes; no live tags/collisions."
   },
   {
     "id": "BB-083",
     "category": "Baserunning",
     "title": "Tag-Up Timing",
-    "image": "083-drill.png"
+    "image": "083-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, base marker, coach with soft ball",
+    "setup": "Runner remains on or retouches the base while coach makes a gentle catch away from the lane.",
+    "steps": [
+      "Watch the ball into the coach’s glove.",
+      "Remain on or retouch the base until the ball is first touched.",
+      "Advance only on the coach go cue.",
+      "Reset for the next scenario."
+    ],
+    "cues": [
+      "Watch first touch",
+      "Know outs",
+      "Listen to coach"
+    ],
+    "progression": "Vary out count and intended advance base.",
+    "safety": "Helmet on. No live throws/tags during teaching reps."
   },
   {
     "id": "BB-084",
     "category": "Baserunning",
     "title": "Rundown Decision Walk-Through",
-    "image": "084-drill.png"
+    "image": "084-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, two base markers, two stationary fielders",
+    "setup": "Use a walking-only rundown teaching lane with no throws/tags.",
+    "steps": [
+      "Start between the bases.",
+      "Read which base is open.",
+      "Change direction under control while staying in the legal basepath.",
+      "Reset and discuss decision."
+    ],
+    "cues": [
+      "Read space",
+      "No contact",
+      "Controlled turns"
+    ],
+    "progression": "Add verbal fielder movement cues while keeping the scenario walking-only.",
+    "safety": "No live pursuit, tags, throws or evasive diving."
   },
   {
     "id": "BB-085",
     "category": "Baserunning",
     "title": "Two-Out Force Read",
-    "image": "085-drill.png"
+    "image": "085-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, base markers, coach situation board",
+    "setup": "Coach identifies a two-out force situation with no live defense.",
+    "steps": [
+      "Confirm the number of outs.",
+      "Identify the force situation.",
+      "On a fair-ball cue, rehearse advancing immediately.",
+      "Reset on foul/dead-ball cue."
+    ],
+    "cues": [
+      "Know outs",
+      "Know force",
+      "Read ball status"
+    ],
+    "progression": "Change which bases are occupied while retaining two outs.",
+    "safety": "Teaching pace only. No live throws/tags; helmet on."
   },
   {
     "id": "BB-086",
     "category": "Sliding",
     "title": "Seated Figure-Four Shape",
-    "image": "086-drill.png"
+    "image": "086-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Helmet, secured padded sliding mat, suitable footwear",
+    "setup": "Use stationary seated practice only with a qualified coach.",
+    "steps": [
+      "Sit on the mat.",
+      "Extend one leg comfortably with the knee relaxed.",
+      "Bend the other leg into a comfortable figure-four shape.",
+      "Hold briefly, then relax."
+    ],
+    "cues": [
+      "Comfortable bend",
+      "Relaxed lead knee",
+      "Never force joints"
+    ],
+    "progression": "Practice hands-up balance in the same stationary shape.",
+    "safety": "No moving slide. No metal cleats on mats. Stop for knee/hip discomfort."
   },
   {
     "id": "BB-087",
     "category": "Sliding",
     "title": "Hands-Up Seated Balance",
-    "image": "087-drill.png"
+    "image": "087-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Helmet, secured padded mat",
+    "setup": "Use the comfortable seated figure-four position; no moving slide.",
+    "steps": [
+      "Sit in the comfortable sliding shape.",
+      "Lift hands clear of the mat.",
+      "Hold balance briefly without falling backward.",
+      "Relax and reset."
+    ],
+    "cues": [
+      "Hands clear",
+      "Stay comfortable",
+      "Balanced torso"
+    ],
+    "progression": "Combine with coach-led verbal slide/run-through decisions without moving.",
+    "safety": "Stationary only. No backward fall, cleats or forced joint position."
   },
   {
     "id": "BB-088",
     "category": "Sliding",
     "title": "Slide or Run-Through?",
-    "image": "088-drill.png"
+    "image": "088-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Helmet, coach situation cards",
+    "setup": "No physical sliding is required. Discuss when to run through first and when a feet-first slide may be appropriate elsewhere.",
+    "steps": [
+      "Coach presents a simple base situation.",
+      "Runner states HOLD, RUN THROUGH or FEET FIRST.",
+      "Walk the chosen path.",
+      "Discuss the decision and reset."
+    ],
+    "cues": [
+      "Know the play",
+      "Listen to coach",
+      "Follow league rules"
+    ],
+    "progression": "Add outs or a simulated tag location to the discussion.",
+    "safety": "No live slide, throw or tag. Follow league sliding rules."
   },
   {
     "id": "BB-089",
     "category": "Sliding",
     "title": "Low-Start Slide Intro",
-    "image": "089-drill.png"
+    "image": "089-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, secured purpose-designed sliding mat, suitable non-cleated footwear",
+    "setup": "Begin only after comfortable seated practice and qualified coach instruction.",
+    "steps": [
+      "Start from a very low controlled position.",
+      "Move a short distance into a feet-first bent-leg slide.",
+      "Keep hands clear of the mat.",
+      "Come to rest and reset."
+    ],
+    "cues": [
+      "Stay low",
+      "Hands clear",
+      "Never jump"
+    ],
+    "progression": "Progress to a short controlled approach only after coach approval.",
+    "safety": "No jumping into slides, metal cleats, rigid bases or headfirst slides. Stop for discomfort."
   },
   {
     "id": "BB-090",
     "category": "Sliding",
     "title": "Straight Feet-First Slide",
-    "image": "090-drill.png"
+    "image": "090-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, secured sliding mat, suitable footwear, clear runout",
+    "setup": "Use a short controlled approach with no base/tagger present.",
+    "steps": [
+      "Approach at controlled pace.",
+      "Lower smoothly into a feet-first bent-leg slide.",
+      "Keep the lead knee relaxed and hands up.",
+      "Come fully to rest before standing."
+    ],
+    "cues": [
+      "Controlled pace",
+      "Relaxed lead knee",
+      "Hands up"
+    ],
+    "progression": "Add a flat soft arrival marker after consistent safe slides.",
+    "safety": "Qualified supervision. No rigid base, tagger, headfirst slide or cleats on mat."
   },
   {
     "id": "BB-091",
     "category": "Sliding",
     "title": "Soft-Marker Arrival",
-    "image": "091-drill.png"
+    "image": "091-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, secured sliding mat, flat soft marker",
+    "setup": "Place a flat soft marker on/near the mat so there is no rigid object to jam the leg.",
+    "steps": [
+      "Coach sets the start area.",
+      "Use a controlled feet-first slide.",
+      "Finish at the soft marker under control.",
+      "Reset fully before repeating."
+    ],
+    "cues": [
+      "Controlled finish",
+      "Relaxed lead knee",
+      "Hands clear"
+    ],
+    "progression": "Change the coach-set start area rather than forcing stride length.",
+    "safety": "No cleats, rigid bases or live tags. Stop for discomfort."
   },
   {
     "id": "BB-092",
     "category": "Sliding",
     "title": "Slide-Distance Read",
-    "image": "092-drill.png"
+    "image": "092-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, approach cones, secured sliding mat, flat marker",
+    "setup": "Coach marks a broad start zone rather than a universal fixed distance.",
+    "steps": [
+      "Walk the approach first.",
+      "Identify the coach-set slide-start zone.",
+      "Rehearse deceleration and body position.",
+      "Add a slow slide only when ready."
+    ],
+    "cues": [
+      "Match pace and ability",
+      "No fixed distance",
+      "Stay controlled"
+    ],
+    "progression": "Adjust start zone based on the athlete’s speed and comfort.",
+    "safety": "Qualified supervision. No cleats or rigid base; limit moving reps."
   },
   {
     "id": "BB-093",
     "category": "Sliding",
     "title": "Slide–Stop–Stand",
-    "image": "093-drill.png"
+    "image": "093-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, secured sliding mat",
+    "setup": "Use a controlled feet-first slide with clear standing space.",
+    "steps": [
+      "Slide under control.",
+      "Come fully to rest.",
+      "Place feet/hands as taught by coach.",
+      "Stand balanced without forcing a pop-up."
+    ],
+    "cues": [
+      "Stop first",
+      "Stand balanced",
+      "No forced pop-up"
+    ],
+    "progression": "Add a game cue before the slide while keeping the stand-up controlled.",
+    "safety": "No cleats/headfirst slides. Stop for pain or discomfort."
   },
   {
     "id": "BB-094",
     "category": "Sliding",
     "title": "Return-to-Base Decision",
-    "image": "094-drill.png"
+    "image": "094-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, flat base marker, secured sliding mat",
+    "setup": "Teach the return decision dry at the base; practice any feet-first slide separately on the mat.",
+    "steps": [
+      "On a return cue, walk back toward the base.",
+      "Discuss whether a feet-first return fits the play.",
+      "Move to the separate mat station if sliding is selected.",
+      "Rehearse the slide under coach supervision."
+    ],
+    "cues": [
+      "Read the play",
+      "No headfirst dive",
+      "Follow coach"
+    ],
+    "progression": "Vary pickoff/return cues without live throws.",
+    "safety": "No live tag/throw during teaching. No cleats on mat or headfirst slides."
   },
   {
     "id": "BB-095",
     "category": "Sliding",
     "title": "Game-Cue Sliding Choice",
-    "image": "095-drill.png"
+    "image": "095-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Helmet, coach situation board, separate sliding station",
+    "setup": "Coach uses HOLD, RUN THROUGH and FEET FIRST cues before any physical repetition.",
+    "steps": [
+      "Read the situation cue.",
+      "Explain the selected action.",
+      "Walk the route first.",
+      "If sliding is selected, rehearse separately at teaching pace."
+    ],
+    "cues": [
+      "Know the play",
+      "Legal slide",
+      "No contact"
+    ],
+    "progression": "Add outs/base context while limiting physical slide reps.",
+    "safety": "Qualified supervision. No live tag, obstruction or headfirst slide."
   },
   {
     "id": "BB-096",
     "category": "Conditioning",
     "title": "Cone Trail Jog",
-    "image": "096-drill.png"
+    "image": "096-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Three cones, clear 20-foot lane",
+    "setup": "Lay out three cones in a simple trail with a clear slowdown area.",
+    "steps": [
+      "Jog the cone trail at an easy pace.",
+      "Slow down gradually after the last cone.",
+      "Walk back and recover."
+    ],
+    "cues": [
+      "Easy pace",
+      "Leave space",
+      "Eyes up"
+    ],
+    "progression": "Change the trail shape slightly or use skipping on one round.",
+    "safety": "Warm up. One runner per lane; allow water and extra rest."
   },
   {
     "id": "BB-097",
     "category": "Conditioning",
     "title": "Line Hop & Stick",
-    "image": "097-drill.png"
+    "image": "097-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Flat taped line, non-slip surface",
+    "setup": "Use a flat line with clear space on both sides.",
+    "steps": [
+      "Make a small two-foot hop over the line.",
+      "Land softly on both feet.",
+      "Hold balance, then reset."
+    ],
+    "cues": [
+      "Quiet feet",
+      "Knees follow toes",
+      "Stay balanced"
+    ],
+    "progression": "Step over the line first or add one extra controlled hop per set.",
+    "safety": "Warm up. Use low hops only; stop for pain."
   },
   {
     "id": "BB-098",
     "category": "Conditioning",
     "title": "Side-Shuffle Path",
-    "image": "098-drill.png"
+    "image": "098-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Two cones, clear 10-foot lane",
+    "setup": "Place two cones 10 feet apart in a clear lateral lane.",
+    "steps": [
+      "Face forward.",
+      "Shuffle to the opposite cone with small steps.",
+      "Reverse direction without crossing the feet."
+    ],
+    "cues": [
+      "Small steps",
+      "Feet stay apart",
+      "Comfortable pace"
+    ],
+    "progression": "Coach can cue left/right direction changes at slow pace.",
+    "safety": "Keep lanes clear. Rest and hydrate as needed."
   },
   {
     "id": "BB-099",
     "category": "Conditioning",
     "title": "Quick-Feet Floor Squares",
-    "image": "099-drill.png"
+    "image": "099-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Four flat taped floor squares",
+    "setup": "Tape four large flat squares on a non-slip surface.",
+    "steps": [
+      "Step both feet into the first square.",
+      "Continue through each square accurately.",
+      "Walk back and reset."
+    ],
+    "cues": [
+      "Accuracy before speed",
+      "Eyes forward",
+      "Control steps"
+    ],
+    "progression": "Change the lead foot or add one more flat square.",
+    "safety": "Secure tape. No raised hurdles; rest as needed."
   },
   {
     "id": "BB-100",
     "category": "Conditioning",
     "title": "Color-Cone Reaction",
-    "image": "100-drill.png"
+    "image": "100-drill.png",
+    "level": "Foundations",
+    "duration": 4,
+    "players": "1+",
+    "equipment": "Three colored cones, home marker, coach",
+    "setup": "Place three colored cones about 10 feet from the home marker.",
+    "steps": [
+      "Coach calls a cone.",
+      "Jog to the called cone.",
+      "Slow down before turning.",
+      "Return to home marker."
+    ],
+    "cues": [
+      "Look up",
+      "Listen first",
+      "Brake before turning"
+    ],
+    "progression": "Mix color/letter cues while keeping pace controlled.",
+    "safety": "One runner per lane. No sharp pivots; hydrate/rest."
   },
   {
     "id": "BB-101",
     "category": "Conditioning",
     "title": "Short Acceleration & Walk Back",
-    "image": "101-drill.png"
+    "image": "101-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Start/finish cones, clear 30-foot lane and runout",
+    "setup": "Mark a 30-foot acceleration zone with extra space to slow down.",
+    "steps": [
+      "Build speed smoothly from the start.",
+      "Run through the finish cone.",
+      "Ease down gradually in the runout.",
+      "Walk back and recover."
+    ],
+    "cues": [
+      "Smooth start",
+      "Relaxed arms",
+      "No sudden stop"
+    ],
+    "progression": "Slightly vary start position while keeping the runout unchanged.",
+    "safety": "Warm up. Keep runout clear; stop before fatigue."
   },
   {
     "id": "BB-102",
     "category": "Conditioning",
     "title": "Shuffle–Turn–Run",
-    "image": "102-drill.png"
+    "image": "102-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Cones for 10-foot shuffle and 20-foot run lane",
+    "setup": "Create an L-shaped route with clear turning and runout space.",
+    "steps": [
+      "Shuffle the first 10 feet without crossing feet.",
+      "Turn under control.",
+      "Run forward 20 feet.",
+      "Slow gradually and walk back."
+    ],
+    "cues": [
+      "Control turn",
+      "Eyes up",
+      "Keep lane"
+    ],
+    "progression": "Alternate turn direction between sets.",
+    "safety": "Start slowly. No planted-foot twisting; maintain clear lanes."
   },
   {
     "id": "BB-103",
     "category": "Conditioning",
     "title": "Low Hop Landing Series",
-    "image": "103-drill.png"
+    "image": "103-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Flat non-slip surface",
+    "setup": "Use open space with no obstacles.",
+    "steps": [
+      "Make one small two-foot hop.",
+      "Land softly with knees aligned.",
+      "Hold balance, then reset."
+    ],
+    "cues": [
+      "Quiet feet",
+      "Knees follow toes",
+      "Stay balanced"
+    ],
+    "progression": "Add a coach cue for forward or lateral low hop.",
+    "safety": "Warm up. Keep hops low; step instead if needed."
   },
   {
     "id": "BB-104",
     "category": "Conditioning",
     "title": "Short Shuttle Control",
-    "image": "104-drill.png"
+    "image": "104-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Two flat markers 15 feet apart",
+    "setup": "Create an out-and-back lane with a broad safe turn zone.",
+    "steps": [
+      "Run toward the far line.",
+      "Brake gradually before the turn.",
+      "Turn using several controlled steps.",
+      "Return and slow down."
+    ],
+    "cues": [
+      "Brake gradually",
+      "Turn with feet",
+      "No sharp twist"
+    ],
+    "progression": "Add one extra trip only if quality stays high.",
+    "safety": "Start at teaching pace; rest 45–60 seconds and keep lane clear."
   },
   {
     "id": "BB-105",
     "category": "Conditioning",
     "title": "Dead-Bug Core Control",
-    "image": "105-drill.png"
+    "image": "105-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Exercise mat",
+    "setup": "Lie on the back with head/neck relaxed and hips/knees comfortably bent.",
+    "steps": [
+      "Brace gently and breathe.",
+      "Extend opposite arm and leg slowly.",
+      "Return to start.",
+      "Switch sides."
+    ],
+    "cues": [
+      "Breathe steadily",
+      "Move slowly",
+      "Keep back comfortable"
+    ],
+    "progression": "Extend the limbs slightly farther only if the back remains comfortable.",
+    "safety": "Stop for back/hip pain. Shorten range as needed."
   },
   {
     "id": "BB-106",
     "category": "Conditioning",
     "title": "Basepath Acceleration Intervals",
-    "image": "106-drill.png"
+    "image": "106-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Cones, clear 40-foot lane and long runout",
+    "setup": "Set a 40-foot acceleration lane with ample slowdown space.",
+    "steps": [
+      "Accelerate smoothly.",
+      "Run through the finish.",
+      "Ease down in the runout.",
+      "Walk back and recover fully."
+    ],
+    "cues": [
+      "Controlled fast effort",
+      "Relaxed arms",
+      "Quality before fatigue"
+    ],
+    "progression": "Change start stance or add reaction cue, not total volume.",
+    "safety": "Warm up; reduce effort in heat and stop before fatigue."
   },
   {
     "id": "BB-107",
     "category": "Conditioning",
     "title": "Lateral Bound & Hold",
-    "image": "107-drill.png"
+    "image": "107-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Level non-slip surface",
+    "setup": "Use clear lateral landing space with no obstacles.",
+    "steps": [
+      "Make a small lateral bound.",
+      "Land on one leg with soft knee.",
+      "Hold balance.",
+      "Return and repeat other side."
+    ],
+    "cues": [
+      "Knee follows toes",
+      "Quiet landing",
+      "Control distance"
+    ],
+    "progression": "Use a step instead of a bound, or slightly increase distance only with good control.",
+    "safety": "Practice while fresh. Stop for knee/ankle pain."
   },
   {
     "id": "BB-108",
     "category": "Conditioning",
     "title": "Three-Cone Direction Change",
-    "image": "108-drill.png"
+    "image": "108-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Three cones about 15 feet apart",
+    "setup": "Make a shallow three-cone zigzag with a clear exit lane.",
+    "steps": [
+      "Accelerate toward the first cone.",
+      "Brake before turning.",
+      "Change direction with several controlled steps.",
+      "Exit through the final cone and slow down."
+    ],
+    "cues": [
+      "Brake before turning",
+      "Stay balanced",
+      "Eyes up"
+    ],
+    "progression": "Coach can change the first direction while spacing remains unchanged.",
+    "safety": "No planted-foot twisting. Rest 60–90 seconds between quality reps."
   },
   {
     "id": "BB-109",
     "category": "Conditioning",
     "title": "Split-Squat Control",
-    "image": "109-drill.png"
+    "image": "109-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Level non-slip surface",
+    "setup": "Use bodyweight only in a comfortable split stance.",
+    "steps": [
+      "Set feet in a stable split stance.",
+      "Lower a short comfortable distance.",
+      "Keep torso upright and front knee tracking with toes.",
+      "Rise and switch sides."
+    ],
+    "cues": [
+      "Bodyweight only",
+      "Knee follows toes",
+      "Upright control"
+    ],
+    "progression": "Increase range slightly only if knees/hips remain comfortable.",
+    "safety": "Warm up. Stop for knee/hip pain; no weights required."
   },
   {
     "id": "BB-110",
     "category": "Conditioning",
     "title": "Side-Plank Stability",
-    "image": "110-drill.png"
+    "image": "110-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Exercise mat",
+    "setup": "Set forearm under shoulder with knees bent and body aligned comfortably.",
+    "steps": [
+      "Lie on the side with knees bent.",
+      "Place elbow under shoulder.",
+      "Lift hips to form a shoulder-to-knee line.",
+      "Hold briefly, lower and switch sides."
+    ],
+    "cues": [
+      "Elbow under shoulder",
+      "Breathe steadily",
+      "Keep hips aligned"
+    ],
+    "progression": "Increase hold by a few seconds only while alignment stays good.",
+    "safety": "Shorten hold or keep hips down if needed. Stop for shoulder/back pain."
   }
 ]

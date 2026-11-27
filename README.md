@@ -1,3 +1,3 @@
-# DrillTime Baseball Coach — 110 Drill Full Production Rebuild v1.0
+# DrillTime Baseball Coach v1.3
 
-All 110 cards rebuilt/replaced through the card-by-card QA sequence and normalized to 1200×800 safe canvases.
+All 110 drills now include drill-specific level, duration, players, equipment, setup, step-by-step instructions, coaching keys, progression and safety guidance. Basketball-style detail screen, timer, favorites, Add to Practice and Practice Builder are included.
